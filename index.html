@@ -10,15 +10,17 @@ header,footer{background:#142d56;color:#ffdf87}header:after,.panel:before{displa
 h2,h3{font-family:"Arial Black",Impact,sans-serif;font-weight:900;font-style:italic;color:#142d56}h2{text-shadow:2px 2px #ffb74a}.panel{background:#fff5d9;border:3px solid #241a36;box-shadow:6px 7px #e85f3a}.panel:before{margin-bottom:24px}.card{border:2px solid #211733;box-shadow:3px 4px #241a36;background:#ffb991}.card:nth-child(3n+2){background:#92d1c0}.card:nth-child(3n){background:#ffcd58}.card b{font-style:italic}.wizard:before{content:"";display:block;height:clamp(80px,15vw,148px);background:linear-gradient(90deg,#0b182229,transparent),url(theme.png) center 74%/cover;border:3px solid #1a1d3d;border-radius:16px;margin-bottom:24px}progress{accent-color:#dc522c}button:not(.link),.btn{border-radius:10px;box-shadow:3px 4px #a73a26}button:not(.link):not(.soft){background:#ffbd32}.gate:before{display:none}.gate{max-width:600px}#notice{font-size:12px}
 @media(max-width:850px){.hero{grid-template-columns:100%;gap:30px}.paper{text-align:left}.hero .scene{margin-bottom:20px}.wizard{padding-top:17px}}
 .cover{container-type:inline-size;position:relative}.cover h1{position:absolute;top:3%;width:100%;margin:0;text-align:center;transform:none;font:900 9.1cqw/.96 Georgia;letter-spacing:-.048em;color:#ffdb79;text-shadow:0 .32cqw #512233}.cover span{display:block;font:italic 3.25cqw/1.6 Georgia;color:#fff0d1;letter-spacing:0;text-shadow:none}.link{text-decoration:none}
+#nav{display:flex;gap:16px;align-items:center}header .link{color:#fff2cf}button.link:hover{color:#d96734}header b{font:italic 700 22px Georgia;text-transform:none;letter-spacing:-.6px}header:after{display:none}header{border-bottom:1px solid #fff2cf40}.night .link{color:#ffdf87}.night .hero{padding-top:32px}.paper p{font:18px/1.48 Georgia}
+@media(max-width:680px){header{justify-content:center;gap:2px;padding:10px 3%}#nav{gap:10px}header b{display:none}#nav button{font-size:14px}.hero{padding-top:16px}.paper p{font-size:17px}}
 </style>
-<div id=notice></div><header><b>▦ &nbsp; When We Were Little</b><div id=nav></div></header>
+<div id=notice></div><header><b>Past Our Bedtime</b><div id=nav></div></header>
 <main id=app></main><footer>Past Our Bedtime · NYE 2027 <span id=save></span></footer>
 <dialog id=modal></dialog><div id=busy role=status hidden></div>
-<template id=home><div class=night><div class=hero><div><div class="cover"><img class=scene src="theme.png" alt="A game of gully cricket between the corner candy shop and a television playing cartoons."><h1>Past Our<br>Bedtime<span>When We Were Little</span></h1></div><div class=tag>December 31, 2026 · 6 PM</div><p>Growing older is inevitable. Growing up is optional.</p><button data-a=start>RSVP ↗</button><br><button class=link data-a=edit>Already RSVP'd? Edit Your Response</button></div>
+<template id=home><div class=night><div class=hero><div><div class="cover"><img class=scene src="theme.png" alt="A game of gully cricket between the corner candy shop and a television playing cartoons."><h1>Past Our<br>Bedtime<span>When We Were Little</span></h1></div><div class=tag>December 31, 2026 · 6 PM</div><p>Growing older is inevitable. Growing up is optional.</p><button data-a=start>RSVP ↗</button> <button class=link data-a=menu>See the potluck</button></div>
 <div class=paper><p>This NewYear's Eve, we're going back to being little.</p><p>Somewhere along the way, we became adults. We started worrying more, laughing a little less, and thinking twice before doing things simply because they made us happy.</p><p>For 2027, we want to rediscover a little of that freedom, innocence, curiosity and the joy of doing absolutely ridiculous things without caring what anyone thinks.</p><p>So, for one night, adulthood is officially cancelled.</p><p>We're building a giant fort, eating our childhood favorites, playing the games we grew up with and staying up way past our bedtime.</p><p>Let's enter 2027 a little less grown-up.</p></div></div></div>
 <div class=wrap><small>01 / Your invitation</small><h2>One night off from growing up.</h2><div id=facts class=grid></div><div class=split><div><h2>What to bring</h2><p>Pack for a night of staying up far too late.</p>
 <svg viewBox="0 0 320 150" width="80%" aria-hidden="true" stroke="#252243" stroke-width="3"><g transform="rotate(-9 140 70)"><rect x="19" y="34" width="190" height="98" rx="18" fill="#7ac7ba"/><rect x="34" y="49" width="160" height="70" rx="16" fill="#fff2cf"/><path d="M40 70h148m-148 24h148" stroke-dasharray="7 4"/></g><path fill="#f29486" d="M164 31Q245 49 300 15L295 111Q222 96 171 123Z"/><path fill="#ffda5a" d="M226 42l9 17 20-1-14 14 6 18-19-9-16 11 3-20-15-11 20-2z"/></svg></div><div id=packing></div></div>
-<h2>What to expect</h2><div class=grid><div class=card><b>The Great Fort Project</b>A giant blanket fort built together.</div><div class=card><b>The Pocket Money Shop</b>The candies, snacks and treats we grew up loving.</div><div class=card><b>The Backbenchers' League</b>Hand cricket, book cricket, pen fights and the games we played when we were supposed to be studying.</div><div class=card><b>The Recess Olympics</b>Childhood toys, silly challenges and questionable competitive spirit.</div><div class=card><b>Create Something Badly</b>Because being good at something is not a prerequisite for enjoying it.</div><div class=card><b>A Taste of Childhood</b>A dinner made up of everyone's childhood favorites.</div><div class=card><b>The Midnight Maggi Club</b>Because staying up late and eating Maggi never gets old.</div></div><button data-a=start>RSVP ↗</button> <button class=soft data-a=menu>Our Childhood Menu</button></div></template>
+<h2>What to expect</h2><div class=grid><div class=card><b>The Great Fort Project</b>A giant blanket fort built together.</div><div class=card><b>The Pocket Money Shop</b>The candies, snacks and treats we grew up loving.</div><div class=card><b>The Backbenchers' League</b>Hand cricket, book cricket, pen fights and the games we played when we were supposed to be studying.</div><div class=card><b>The Recess Olympics</b>Childhood toys, silly challenges and questionable competitive spirit.</div><div class=card><b>Create Something Badly</b>Because being good at something is not a prerequisite for enjoying it.</div><div class=card><b>A Taste of Childhood</b>A dinner made up of everyone's childhood favorites.</div><div class=card><b>The Midnight Maggi Club</b>Because staying up late and eating Maggi never gets old.</div></div><button data-a=start>RSVP ↗</button> <button class=soft data-a=menu>See the potluck</button> <button class=link data-a=edit>Edit my RSVP</button></div></template>
 <script>
 const CATS=['Appetizer','Main Course','Snack','Dessert','Beverage'],
 DIETS=['Vegetarian','Vegan','Contains Egg','Non-vegetarian'],
@@ -84,7 +86,7 @@ function prepare(r){
 const questions=["Upload a photograph of little you.", "What were you called as a child?", "Where did you spend most of your childhood?", "What was your favorite cartoon or TV show growing up?", "What song instantly takes you back to your childhood?", "What was your favorite game to play growing up?", "What was your favorite game to play in school when you were supposed to be studying?", "What was your favorite candy or snack growing up?", "What did you want to become when you grew up?", "What was the one toy you always wanted as a child?", "What's something you've always wanted to try for fun but never did because you felt too shy, self-conscious or worried you wouldn't be good at it?", "What was your favorite subject in school?", "Who was your favorite superhero or fictional character growing up?", "What was your favorite ice cream flavor growing up?", "What was your favorite school lunchbox food?", "What was your favorite color as a child?"], pack=["Your comfiest PJs.", "Your favorite travel bed or air mattress.", "Your comforter.", "Your favorite pillows.", "A blanket to contribute to our giant fort.", "A dish you absolutely loved growing up.", "Your willingness to be a little ridiculous."], pledges=["I promise to arrive in my comfiest PJs.", "I'll bring my travel bed, pillows, comforter and a blanket for our giant fort, or arrange a spare with the hosts.", "I'll bring a little taste of my childhood.", "I'll leave work talk and adult responsibilities at the door.", "I promise not to say, \u201cI'm too old for this.\u201d", "I understand that being good at something is NOT a prerequisite for having fun.", "I will respect everyone's boundaries and comfort.", "I'll enter 2027 a little less grown-up."], privacy="Your answers will only be accessible to the organizers and may be used in lighthearted activities during the party. Please share only what you're comfortable having shared with the group.", intro="Before we became responsible adults, we were little people with big dreams, favorite cartoons, questionable hobbies and an unlimited capacity for fun.\n\nTell us a little about who you were.", foodIntro="Remember that one dish you could never get enough of growing up?\n\nIt could be a school lunchbox favorite, an after-school snack, a street food obsession or something you simply loved eating.\n\nBring a little taste of your childhood for everyone to experience. It doesn't have to be fancy \u2014 it just has to mean something to you!";
 'use strict';
 const $=id=>document.getElementById(id),uid=()=>crypto.randomUUID().replaceAll('-',''),esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),bytes=b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0)),b64=b=>{let s='';for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode(...b.slice(i,i+8192));return btoa(s)},encoded=s=>new TextEncoder().encode(s);
-let code='',key='',settings={},r,step='home',menu=[],pics={},rev=0,request='',busy=false,generation=0;
+let key='',settings={},r,step='home',menu=[],pics={},rev=0,request='',busy=false,generation=0;
 const token=()=>uid()+uid(),guest=()=>({id:uid(),gear:[]}),dish=id=>({id:uid(),people:[id],all:[],serve:[]});
 async function seal(secret,v,open=false){
  let k=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',encoded(secret)),'AES-GCM',false,[open?'decrypt':'encrypt']);
@@ -101,7 +103,7 @@ function rpc(action,args={}){
  
  req.onload=()=>{try{const out=JSON.parse(req.responseText);if(out.ok)resolve(out.value);else reject(Error(out.error))}catch{reject(Error('Could not verify the save. Retry without changing your answers.'))}};
  req.onerror=req.ontimeout=()=>reject(Error('Connection interrupted. Retry without changing your answers.'));
- req.send(JSON.stringify({action,code,...args}))
+ req.send(JSON.stringify({action,...args}))
  })
 }
 
@@ -119,16 +121,15 @@ function draft(){
  queue=queue.then(async()=>{if(generation!==n)return;const data=await seal(k,v);if(generation!==n)return;localStorage.setItem('pob.draft',JSON.stringify(data));sessionStorage.setItem('pob.key',k);$('save').textContent='Encrypted draft saved on this device'}).catch(()=>{$('save').textContent='Draft could not be saved. Keep this tab open.'})
 }
 function resetDraft(){generation++;localStorage.removeItem('pob.draft');sessionStorage.removeItem('pob.key');$('save').textContent=''}
-function nav(){return act('home','Invitation','link')+act('menu','Menu','link')+(key&&step!=='home'&&step!=='attendance'?act('key','Private code','link'):'')}
+function nav(){return act('home','The invite','link')+act('menu','The potluck','link')+(step==='home'?act('start','Count me in ↗'):'')}
 function home(){
  step='home';$('nav').innerHTML=nav();$('app').innerHTML=$('home').innerHTML;
  $('facts').innerHTML=facts();$('packing').innerHTML=packing();
- if(localStorage.getItem('pob.draft'))$('nav').innerHTML+=act('resume','Resume draft');
+ if(localStorage.getItem('pob.draft')&&sessionStorage.getItem('pob.key'))$('nav').innerHTML+=act('resume','Resume draft');
  window.scrollTo(0,0)
 }
-function gate(){$('app').innerHTML='<div class="wrap wizard gate"><div class="cover"><img class=scene src="theme.png" alt="A game of gully cricket between the corner candy shop and a television playing cartoons."><h1>Past Our<br>Bedtime<span>When We Were Little</span></h1></div><div class=panel><h3>For invited friends</h3><form id=unlock><label>Invitation code<input id=code required type=password autocomplete=off></label><button>Open invitation →</button></form><div id=error role=alert></div></div></div>'}
-async function unlock(){working('Opening your invitation…');settings=await rpc('settings');working();home()}
-function codeBox(){show('<h3>Keep this private</h3>'+p('Save this personal code now. It unlocks your entire group’s answers and photos. Use it to resume a draft on this device or edit after submission. Do not share it.')+'<input aria-label="Private recovery code" readonly id=secret value="'+key+'">'+act('copy','Copy code')+act('close','Continue','soft'))}
+function personalLink(){return location.href.split('#')[0]+'#edit='+key}
+function codeBox(){show('<h3>Your private edit link</h3>'+p('Save this link for changes to your RSVP. Anyone with it can see your group’s answers and photos, so keep it to yourself.')+'<input aria-label="Private edit link" readonly id=secret value="'+esc(personalLink())+'">'+act('copy','Copy link')+act('close','Done','soft'))}
 function routes(){return r.yes?['attendance','names',...r.guests.map(g=>g.id),'food','logistics','agreement','review']:['attendance','decline']}
 let fields={};
 function field(o,k,l,req=false,type='text',help=''){
@@ -172,16 +173,16 @@ function render(keep=false){
  switch(step){
  case 'attendance':title='RSVP';body='<h3>Adulthood is officially cancelled on December 31st. Are you in?</h3>'+act('yes','YES! Count me in.')+act('no','Unfortunately, adulthood has other plans.','soft');button='';break;
  case 'decline':title='We’ll miss you';body=field(r,'name','Your name',true)+field(r,'message','Message for the hosts',false,'area');button='Submit decline';break;
- case 'names':title='The Permission Slip';body='<h3>Assemble Your Little Troublemakers</h3>'+'<label>How many guests are coming, including yourself? *<select id=count>'+Array.from({length:settings.max},(_,j)=>'<option '+(j+1===r.guests.length?'selected':'')+'>'+(j+1)+'</option>').join('')+'</select></label>'+r.guests.map((x,j)=>field(x,'name','Guest '+(j+1)+' — Full name',true)+field(x,'display','Menu display name',false,'text','Defaults to your first name.')+(r.guests.length>1?act('removeGuest','Remove this guest','link',j):'')).join('')+field(r,'email','Contact email',true,'email');break;
+ case 'names':title='The Permission Slip';body='<h3>Assemble Your Little Troublemakers</h3>'+'<label>How many guests are coming, including yourself? *<select id=count>'+Array.from({length:settings.max},(_,j)=>'<option '+(j+1===r.guests.length?'selected':'')+'>'+(j+1)+'</option>').join('')+'</select></label>'+r.guests.map((x,j)=>field(x,'name','Guest '+(j+1)+' — Full name',true)+field(x,'display','Menu display name',false,'text','Visible on the public potluck. Defaults to your first name.')+(r.guests.length>1?act('removeGuest','Remove this guest','link',j):'')).join('')+field(r,'email','Contact email',true,'email');break;
  case 'food':title='A Taste of Childhood';body=food();break;
  case 'logistics':title='A Tiny Bit of Adulting';body=logistics();break;
- case 'agreement':title="The Little People's Agreement";body='<span class=stamp>Official permission to be a child again.</span><br>'+act('all','Select All','soft')+pledges.map((x,j)=>tick('p'+j,x,r.promises[j],true)).join('')+'<hr>'+p('Joining any activity is always your choice.')+tick('consent','I agree to private storage of this RSVP, use of answers in party activities, display of approved photos at the private event and sharing dish names, display names, dietary labels and allergens with invited guests. *',r.consent,true)+tick('group','I confirm that everyone included agrees to this submission and these uses. *',r.group,true);break;
+ case 'agreement':title="The Little People's Agreement";body='<span class=stamp>Official permission to be a child again.</span><br>'+act('all','Select All','soft')+pledges.map((x,j)=>tick('p'+j,x,r.promises[j],true)).join('')+'<hr>'+p('Joining any activity is always your choice.')+tick('consent','I agree to private storage of this RSVP, use of answers in party activities, display of approved photos at the private event and showing dish names, display names, dietary labels and declared allergens to anyone who visits the potluck. *',r.consent,true)+tick('group','I confirm that everyone included agrees to this submission and these uses. *',r.group,true);break;
  case 'review':title='Ready to Stay Up Past Your Bedtime?';body=summary(true);button='Grant Me Permission!';break;
- case 'done':title=r.yes?'PERMISSION GRANTED!':"We'll miss you! Here's to a wonderful 2027.";body=(preview?'<div class=alert>Local rehearsal only. Nothing was sent to the hosts.</div>':'')+(r.yes?p('Your adult responsibilities have been temporarily suspended.')+'<h3>December 31, 2026</h3>'+p('See you past your bedtime!')+'<div class=grid>'+facts()+'</div>'+summary(false)+'<h3>What to bring</h3>'+packing()+act('calendar','Add Event to Calendar','soft'):'')+act('again','Edit My RSVP')+act('key','Save private edit code','soft');button='';break;
+ case 'done':title=r.yes?'PERMISSION GRANTED!':"We'll miss you! Here's to a wonderful 2027.";body=(preview?'<div class=alert>Local rehearsal only. Nothing was sent to the hosts.</div>':'')+(r.yes?p('Your adult responsibilities have been temporarily suspended.')+'<h3>December 31, 2026</h3>'+p('See you past your bedtime!')+'<div class=grid>'+facts()+'</div>'+summary(false)+'<h3>What to bring</h3>'+packing()+act('calendar','Add Event to Calendar','soft'):'')+act('again','Edit My RSVP')+act('key','Save my edit link','soft');button='';break;
  default:title='Meet Little You!';body=profile(g)
  }
  $('app').innerHTML='<div class="wrap wizard">'+(step==='done'?'':'<small>'+(i===0?'Attendance':'Step '+(i+1)+' of '+route.length)+'</small><progress value="'+(i+1)+'" max="'+route.length+'" aria-label="RSVP progress"></progress>')+'<div class=panel><h2 tabindex="-1">'+esc(title)+'</h2><form id=flow>'+(button&&step!=='review'?'<aside>* Required</aside>':'')+body+'<div role=alert id=error></div><div class=bar>'+(step==='done'?'':act('back','← Back','link'))+(button?'<button>'+button+'</button>':'')+'</div></form></div></div>';
- if(step==='names')$('flow').insertAdjacentHTML('afterbegin','<aside>To finish later, save your private code from the top of this page.</aside>');if(step==='food')warnings();if(keep)window.scrollTo(0,y);else{window.scrollTo(0,0);document.querySelector('h2').focus({preventScroll:true})}draft()
+ if(step==='food')warnings();if(keep)window.scrollTo(0,y);else{window.scrollTo(0,0);document.querySelector('h2').focus({preventScroll:true})}draft()
 }
 async function move(to){if(to==='food'||to==='review'){if(to==='food'&&!r.initialized){r.dishes=r.guests.map(g=>dish(g.id));r.initialized=true}step=to;render();await refresh()}else{step=to;render()}}
 function changed(){request=uid();draft()}
@@ -214,9 +215,9 @@ document.onchange=async e=>{try{
  if(e.target.id==='file'&&e.target.files.length)await upload(e.target.files[0],r.guests.find(g=>g.id===step))
  }catch(e){error(e)}};
 async function restore(k,draftOnly){
- check(/^[a-f0-9]{64}$/.test(k),'Enter the full private code.');
+ check(/^[a-f0-9]{64}$/.test(k),'Paste the private edit link you saved.');
  working('Opening your RSVP…');let v;
- if(draftOnly){try{v=await seal(k,JSON.parse(localStorage.getItem('pob.draft')),true)}catch{throw Error('This code does not unlock the local draft.')}}
+ if(draftOnly){try{v=await seal(k,JSON.parse(localStorage.getItem('pob.draft')),true)}catch{throw Error('This draft belongs to another session.')}}
  else{let result=await rpc('read',{key:k});v={r:result.r,rev:result.rev,request:uid(),step:'attendance'};v.r.initialized=v.r.yes;v.r.promises??=Array(8).fill(false)}
  let images={};for(let g of v.r.guests)if(g.photo){try{images[g.photo]='data:image/jpeg;base64,'+await rpc('photo',{key:k,id:g.id,photo:g.photo})}catch{if(!draftOnly||!e.message.includes('expired'))throw Error('Could not load a saved photo. Retry.');delete g.photo;g.consent=false;v.step=g.id}}
  key=k;pics=images;r=v.r;rev=v.rev;request=v.request;working();await move(v.step)
@@ -226,12 +227,12 @@ async function submit(){
  try{
  if(r.yes)await refresh();validate(r,settings.max,menu);
  working(preview?'Saving to this browser only…':'Saving your RSVP…');
- let result=await rpc('submit',{key,request,rev,r:prepare(r)});rev=result.rev;resetDraft();step='done';working();render();if(r.yes)codeBox()
+ let result=await rpc('submit',{key,request,rev,r:prepare(r)});rev=result.rev;resetDraft();step='done';working();render()
  }catch(e){working();if(/similar dish|Menu changed/i.test(e.message))await move('food');throw e}
 }
 document.onsubmit=async e=>{e.preventDefault();if(busy)return;try{
- if(e.target.id==='unlock'){code=$('code').value.trim();return await unlock()}
- if(e.target.id==='recover'){let k=$('recoverKey').value.trim(),resume=e.target.dataset.mode==='resume';$('modal').close();return await restore(k,resume)}
+ 
+ if(e.target.id==='recover'){let k=$('recoverKey').value.trim().split('#edit=').pop(),resume=e.target.dataset.mode==='resume';$('modal').close();return await restore(k,resume)}
  if(step==='review'||step==='decline')return await submit();
  if(step==='attendance')return;
  if(step==='food'){working('Checking the latest menu…');await refresh();working()}
@@ -244,14 +245,15 @@ document.onclick=async e=>{
  let t=e.target.closest('[data-a]');if(!t||busy)return;let {a,i}=t.dataset,g=r?.guests.find(x=>x.id===step);
  try{
  switch(a){
- case 'start':if(localStorage.getItem('pob.draft')&&!confirm('Replace the saved draft on this device? Choose Cancel and Resume draft to keep it.'))return;resetDraft();key=token();request=uid();rev=0;pics={};r={guests:[guest()],dishes:[],promises:Array(8).fill(false)};return await move('attendance');
+ case 'start':if(sessionStorage.getItem('pob.key')&&localStorage.getItem('pob.draft')&&!confirm('Replace the saved draft on this device? Choose Cancel and Resume draft to keep it.'))return;resetDraft();key=token();request=uid();rev=0;pics={};r={guests:[guest()],dishes:[],promises:Array(8).fill(false)};return await move('attendance');
  case 'key':return codeBox();
- case 'copy':$('secret').select();await navigator.clipboard.writeText(key);t.textContent='Copied';return;
+ case 'copy':$('secret').select();await navigator.clipboard.writeText(personalLink());t.textContent='Copied';return;
  case 'close':return $('modal').close();
  case 'home':return home();
  case 'menu':show('Loading menu…');try{await refresh();if($('modal').open)show(menuHtml())}catch{show('Unable to load the menu. '+act('menu','Retry'))}return;
- case 'edit':case 'resume':if(a==='edit'&&localStorage.getItem('pob.draft')&&!confirm('Opening an existing response will replace your local draft. Continue?'))return;
- return show('<form id=recover data-mode="'+a+'"><label>Private '+a+' code<input id=recoverKey required type=password value="'+(a==='resume'?esc(sessionStorage.getItem('pob.key')):'')+'"></label><button>Open my RSVP</button></form>');
+ case 'resume':if(sessionStorage.getItem('pob.key'))return await restore(sessionStorage.getItem('pob.key'),true);return home();
+ case 'edit':if(a==='edit'&&sessionStorage.getItem('pob.key')&&localStorage.getItem('pob.draft')&&!confirm('Opening an existing response will replace your local draft. Continue?'))return;
+ return show('<form id=recover data-mode="'+a+'"><label>Your private edit link<input id=recoverKey required type=password value="'+(a==='resume'?esc(sessionStorage.getItem('pob.key')):'')+'"></label><button>Open my RSVP</button></form>');
  case 'again':request=uid();return await move('attendance');
  case 'yes':case 'no':if(a==='no'&&rev&&r.guests.some(g=>g.photo)&&!confirm('Submitting a decline will cancel this entire group and remove its active photos and dishes. Continue?'))return;r.yes=a==='yes';if(!r.guests.length){r.guests=[guest()];r.initialized=false};r.name??=r.guests[0].name;changed();await move(r.yes?'names':'decline');return;
  case 'back':{let arr=routes();return await move(arr[arr.indexOf(step)-1]||'home')}
@@ -273,6 +275,12 @@ document.onclick=async e=>{
  }catch(e){error(e)}
 };
 if(!preview)setInterval(()=>{if(!document.hidden&&!busy&&step==='food'&&!$('modal').open)refresh().catch(()=>{$('error').textContent='The menu could not refresh. Reopen the menu to retry.'})},60000);
-if(preview){$('notice').textContent='PRIVATE PREVIEW · Use test data only. Local browser storage. No Google uploads or emails.';unlock().catch(error)}else gate();
+if(preview)$('notice').textContent='PRIVATE PREVIEW · Local test data only.';
+settings={max:10,location:'44282 Nowland Drive, Canton, MI',targets:[]};
+home();
+const editMatch=location.hash.match(/^#edit=([a-f0-9]{64})$/);
+if(editMatch)history.replaceState(null,'',location.href.split('#')[0]);
+rpc('settings').then(v=>{settings=v;if(step==='home')$('facts').innerHTML=facts()}).catch(()=>{});
+if(editMatch)restore(editMatch[1],false).catch(error);
 
 </script></html>
