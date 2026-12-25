@@ -12,6 +12,7 @@ h2,h3{font-family:"Arial Black",Impact,sans-serif;font-weight:900;font-style:ita
 .cover{container-type:inline-size;position:relative}.cover h1{position:absolute;top:3%;width:100%;margin:0;text-align:center;transform:none;font:900 9.1cqw/.96 Georgia;letter-spacing:-.048em;color:#ffdb79;text-shadow:0 .32cqw #512233}.cover span{display:block;font:italic 3.25cqw/1.6 Georgia;color:#fff0d1;letter-spacing:0;text-shadow:none}.link{text-decoration:none}
 #nav{display:flex;gap:16px;align-items:center}header .link{color:#fff2cf}button.link:hover{color:#d96734}header b{font:italic 700 22px Georgia;text-transform:none;letter-spacing:-.6px}header:after{display:none}header{border-bottom:1px solid #fff2cf40}.night .link{color:#ffdf87}.night .hero{padding-top:32px}.paper p{font:18px/1.48 Georgia}
 @media(max-width:680px){header{justify-content:center;gap:2px;padding:10px 3%}#nav{gap:10px}header b{display:none}#nav button{font-size:14px}.hero{padding-top:16px}.paper p{font-size:17px}}
+h3.chapter{margin-top:32px;padding-top:20px;border-top:2px dashed #dd9b52;color:#893328;font-size:24px}.picks{display:flex;flex-wrap:wrap;gap:6px}.picks button.soft,.picks button.link{font:600 14px "Trebuchet MS",sans-serif;padding:8px 11px;margin:0;min-height:42px;border-radius:18px;box-shadow:none;border:1px solid #a89169}.picks button.link{border-style:dashed}.picks button[aria-pressed=true]{background:#124e53;color:white}.memory{margin-bottom:24px}.memory label{font-size:18px;line-height:1.35}.memory input{margin:8px 0}.memory .hint{margin-top:4px}
 </style>
 <div id=notice></div><header><b>Past Our Bedtime</b><div id=nav></div></header>
 <main id=app></main><footer>Past Our Bedtime · NYE 2027 <span id=save></span></footer>
@@ -83,7 +84,7 @@ function prepare(r){
  a.dishes=r.dishes.map(d=>{let x=pick(d,['id','name','people','cat','diet','ingredients','all','other','connection','qty','serve','prep','notes','ack']);if(!x.all.includes('Other'))delete x.other;if(x.serve.includes('Ready to serve'))delete x.prep;return x});return a
 }
 
-const questions=["Upload a photograph of little you.", "What were you called as a child?", "Where did you spend most of your childhood?", "What was your favorite cartoon or TV show growing up?", "What song instantly takes you back to your childhood?", "What was your favorite game to play growing up?", "What was your favorite game to play in school when you were supposed to be studying?", "What was your favorite candy or snack growing up?", "What did you want to become when you grew up?", "What was the one toy you always wanted as a child?", "What's something you've always wanted to try for fun but never did because you felt too shy, self-conscious or worried you wouldn't be good at it?", "What was your favorite subject in school?", "Who was your favorite superhero or fictional character growing up?", "What was your favorite ice cream flavor growing up?", "What was your favorite school lunchbox food?", "What was your favorite color as a child?"], pack=["Your comfiest PJs.", "Your favorite travel bed or air mattress.", "Your comforter.", "Your favorite pillows.", "A blanket to contribute to our giant fort.", "A dish you absolutely loved growing up.", "Your willingness to be a little ridiculous."], pledges=["I promise to arrive in my comfiest PJs.", "I'll bring my travel bed, pillows, comforter and a blanket for our giant fort, or arrange a spare with the hosts.", "I'll bring a little taste of my childhood.", "I'll leave work talk and adult responsibilities at the door.", "I promise not to say, \u201cI'm too old for this.\u201d", "I understand that being good at something is NOT a prerequisite for having fun.", "I will respect everyone's boundaries and comfort.", "I'll enter 2027 a little less grown-up."], privacy="Your answers will only be accessible to the organizers and may be used in lighthearted activities during the party. Please share only what you're comfortable having shared with the group.", intro="Before we became responsible adults, we were little people with big dreams, favorite cartoons, questionable hobbies and an unlimited capacity for fun.\n\nTell us a little about who you were.", foodIntro="Remember that one dish you could never get enough of growing up?\n\nIt could be a school lunchbox favorite, an after-school snack, a street food obsession or something you simply loved eating.\n\nBring a little taste of your childhood for everyone to experience. It doesn't have to be fancy \u2014 it just has to mean something to you!";
+const questions=["Got a photo of little you?", "What did everyone call you back then?", "Where was home when you were ten?", "You\u2019ve got the remote all to yourself. What\u2019s on?", "Which song takes you straight back to being ten?", "Someone\u2019s yelling \u201cCome down and play!\u201d What are you playing?", "The teacher turns to the blackboard. What game starts on the last bench?", "You\u2019ve got \u20b95 and the whole corner shop to choose from. What\u2019s the first thing you buy?", "At eight, what did you think you\u2019d be doing for a living by now?", "Which toy would\u2019ve made you the happiest kid on the street?", "If we all agreed to be terrible at it together, what would you finally try?", "Which class did you actually look forward to?", "Whose superpowers or secret gadgets did you want?", "Here comes the ice cream cart. What are you getting?", "What was in your lunchbox on the days everyone wanted a bite?", "Which colour in your crayon box wore down to a tiny stub?"], pack=["Your comfiest PJs.", "Your favorite travel bed or air mattress.", "Your comforter.", "Your favorite pillows.", "A blanket to contribute to our giant fort.", "A dish you absolutely loved growing up.", "Your willingness to be a little ridiculous."], pledges=["I promise to arrive in my comfiest PJs.", "I'll bring my travel bed, pillows, comforter and a blanket for our giant fort, or arrange a spare with the hosts.", "I'll bring a little taste of my childhood.", "I'll leave work talk and adult responsibilities at the door.", "I promise not to say, \u201cI'm too old for this.\u201d", "I understand that being good at something is NOT a prerequisite for having fun.", "I will respect everyone's boundaries and comfort.", "I'll enter 2027 a little less grown-up."], privacy="", intro="Quick, before you overthink it. Tap a favourite or type your own. A word or two is plenty.", foodIntro="Which dish would you happily eat straight out of the lunchbox before first period? Bring that. Homemade or picked up on the way, we\u2019re eating it either way.";
 'use strict';
 const $=id=>document.getElementById(id),uid=()=>crypto.randomUUID().replaceAll('-',''),esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),bytes=b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0)),b64=b=>{let s='';for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode(...b.slice(i,i+8192));return btoa(s)},encoded=s=>new TextEncoder().encode(s);
 let key='',settings={},r,step='home',menu=[],pics={},rev=0,request='',busy=false,generation=0;
@@ -118,7 +119,7 @@ function draft(){
  if(!key||['home','done','gate'].includes(step))return;
  const v=JSON.parse(JSON.stringify({r,step,request,rev})),k=key,n=++generation;
  $('save').textContent='Saving draft…';
- queue=queue.then(async()=>{if(generation!==n)return;const data=await seal(k,v);if(generation!==n)return;localStorage.setItem('pob.draft',JSON.stringify(data));sessionStorage.setItem('pob.key',k);$('save').textContent='Encrypted draft saved on this device'}).catch(()=>{$('save').textContent='Draft could not be saved. Keep this tab open.'})
+ queue=queue.then(async()=>{if(generation!==n)return;const data=await seal(k,v);if(generation!==n)return;localStorage.setItem('pob.draft',JSON.stringify(data));sessionStorage.setItem('pob.key',k);$('save').textContent='Saved for later'}).catch(()=>{$('save').textContent='Draft could not be saved. Keep this tab open.'})
 }
 function resetDraft(){generation++;localStorage.removeItem('pob.draft');sessionStorage.removeItem('pob.key');$('save').textContent=''}
 function nav(){return act('home','The invite','link')+act('menu','The potluck','link')+(step==='home'?act('start','Count me in ↗'):'')}
@@ -129,7 +130,7 @@ function home(){
  window.scrollTo(0,0)
 }
 function personalLink(){return location.href.split('#')[0]+'#edit='+key}
-function codeBox(){show('<h3>Your private edit link</h3>'+p('Save this link for changes to your RSVP. Anyone with it can see your group’s answers and photos, so keep it to yourself.')+'<input aria-label="Private edit link" readonly id=secret value="'+esc(personalLink())+'">'+act('copy','Copy link')+act('close','Done','soft'))}
+function codeBox(){show('<h3>Your private edit link</h3>'+p('Keep this link handy if plans change. It’s just for you.')+'<input aria-label="Private edit link" readonly id=secret value="'+esc(personalLink())+'">'+act('copy','Copy link')+act('close','Done','soft'))}
 function routes(){return r.yes?['attendance','names',...r.guests.map(g=>g.id),'food','logistics','agreement','review']:['attendance','decline']}
 let fields={};
 function field(o,k,l,req=false,type='text',help=''){
@@ -140,60 +141,82 @@ function field(o,k,l,req=false,type='text',help=''){
 function multi(o,k,label,values,labels=values){
  const a='f'+Object.keys(fields).length;fields[a]=[o,k];return '<fieldset><legend>'+esc(label)+' *</legend><div class=choices>'+values.map((v,i)=>'<label><input type=checkbox data-f="'+a+'" value="'+esc(v)+'" '+(o[k].includes(v)?'checked':'')+'>'+esc(labels[i])+'</label>').join('')+'</div></fieldset>'
 }
-const Q=['nick','town','tv','song','game','school','snack','dream','toy','try','subject','hero','ice','lunch','color'],hints=['A nickname, shortened name or anything you remember being called.','','Tom & Jerry, Shaka Laka Boom Boom, Son Pari, Pokémon, Takeshi’s Castle.','Any song, any language. A movie song, cartoon theme, advertisement jingle or something you remember listening to.','Hide-and-seek, cricket, carrom, badminton, marbles, skipping.','Hand cricket, book cricket, pen fight, SOS, FLAMES, Name Place Animal Thing.','That one thing you would happily spend all your pocket money on.','Think back to what little you imagined becoming, before adult life happened.','A particular toy, game, stationery item or anything that fascinated you growing up.',"Think hobbies, creative activities, playful experiences or skills. Keep it lighthearted and something you'd be comfortable sharing with the group. Singing karaoke, painting, learning a dance or making something out of clay."];
+const Q=['nick','town','tv','song','game','school','snack','dream','toy','try','subject','hero','ice','lunch','color'];
+const picks={
+ tv:['Tom & Jerry','Scooby-Doo','Shaktimaan','DuckTales','The Jungle Book'],
+ game:['Gully cricket','Hide-and-seek','Seven stones','Carrom','Skipping'],
+ school:['Book cricket','Pen fight','FLAMES','Hand cricket','Name Place Animal Thing'],
+ snack:['Mango Bite','Poppins','Boomer','Uncle Chipps','Then Mittai'],
+ dream:['Pilot','Cricketer','Teacher','Detective','Film star'],
+ toy:['Hot Wheels','Water ring game','Remote-control car','Barbie'],
+ try:['Sing karaoke','Dance on stage','Try stand-up','Make pottery','Do a magic trick'],
+ subject:['PT','Art','Science','Maths','Lunch break'],
+ hero:['Shaktimaan','Captain Planet','Batman','Sailor Moon'],
+ ice:['Orange stick','Chocobar','Mango duet','Kulfi','Cassata'],
+ lunch:['Lemon rice','Aloo paratha','Bread pizza','Idli with podi'],
+ color:['Red','Blue','Green','Yellow','Purple','Pink','Orange']
+};
+const hints={nick:'Even if only one person still gets away with calling you that.',song:'Film song, cartoon intro, that one ad jingle… any language goes.',try:'Something you’ve been a bit shy to try. You’re allowed to pass.'};
+function memoryField(g,k,i){
+ let head=({tv:'After school',school:'Backbench business',dream:'Big plans',subject:'Quick, last five!'})[k];
+ let answer=field(g,k,questions[i+1],REQUIRED.includes(k),'text',hints[k]);
+ let choices=(picks[k]||[]).map((word,j)=>act('pick',word,'soft',k+':'+j)).join('');
+ let extra=k==='song'?'<details><summary>Know the movie or have a link?</summary>'+field(g,'artist','Movie, album or singer')+field(g,'link','YouTube or Spotify link',false,'url')+'</details>':'';
+ return (head?'<h3 class=chapter>'+head+'</h3>':'')+'<div class=memory>'+answer+'<div class=picks>'+choices+(REQUIRED.includes(k)?act('skip','Pass','link',k):'')+'</div>'+extra+'</div>'
+}
 function thumb(g){return g.photo&&pics[g.photo]?'<img class=thumb alt="Childhood photo of '+esc(g.name)+'" src="'+pics[g.photo]+'">':''}
 function complete(g){return !!(g.photo&&g.consent&&REQUIRED.every(k=>g[k]?.trim()))}
+function escName(g){return g.name.trim().split(/\s+/)[0]}
 function profile(g){
- const ix=r.guests.indexOf(g);
- return p(intro)+'<aside>'+esc(privacy)+'</aside><p>'+r.guests.map(x=>'<b>'+esc(x.name)+(complete(x)?' ✓':x===g?' ●':' ○')+'</b>').join(' · ')+'</p><small>'+ (r.guests.length-ix-1)+' remaining after this page</small><h3>Little '+esc(g.name)+'</h3><label>'+esc(questions[0])+' *<span class=hint>Preferably a photograph of yourself between the ages of 3 and 10. Pick one you’re comfortable sharing during the party. JPEG, PNG, WebP or HEIC up to 15 MB. HEIC needs a compatible browser.</span><input id=file type=file accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif"></label><div role=status id=photoStatus>'+(g.photo?thumb(g)+(preview?'Saved in local preview':'Uploaded privately')+act('remove','Remove photo','link'):'Choose a photo to begin.')+'</div>'+tick('permission','The person pictured agrees to this photo being shown at our private party. *',g.consent,true)+'<aside>Photo permission is required. Please contact the hosts for an accommodation if needed.</aside>'+
- Q.map((k,i)=>field(g,k,questions[i+1],REQUIRED.includes(k),k==='try'?'area':'text',hints[i])+(REQUIRED.includes(k)?act('skip','Nothing comes to mind','link',k):'')+(k==='song'?field(g,'artist','Movie, album or artist')+field(g,'link','YouTube or Spotify link',false,'url'):'')+(k==='color'?['Red','Blue','Green','Yellow','Purple','Pink','Orange'].map(c=>act('color',c,'soft',c)).join(''):'' )).join('')
+ 
+ return '<small>'+r.guests.map(x=>esc(x.name)+(complete(x)?' ✓':x===g?' ●':'')).join(' · ')+'</small><h3>Little '+esc(g.name.trim().split(/\s+/)[0])+'</h3><label>'+esc(questions[0])+' *<span class=hint>Somewhere around ages 3 to 10. Bonus points for a spectacular haircut.</span><input id=file type=file accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif"></label><div role=status id=photoStatus>'+(g.photo?thumb(g)+'Looking good! '+act('remove','Pick a different one','link'):'Up to 15 MB. A phone photo of an old print works too.')+'</div>'+tick('permission',escName(g)+' is happy for us to share this photo and these answers with the gang at the party. *',g.consent,true)+p(intro)+Q.map((k,i)=>memoryField(g,k,i)).join('')
 }
 function menuHtml(){
- return '<h3>Our Childhood Menu</h3>'+p('See what everyone is bringing before choosing your own childhood favorite.')+'<aside>Allergens are reported by contributors. These are not guarantees.</aside>'+CATS.map((c,i)=>{let ds=menu.filter(d=>d.cat===c);return '<h3>'+c+'s · '+ds.length+(settings.targets?.[i]?' / suggested '+esc(settings.targets[i]):'')+'</h3>'+(ds.length?ds.map(d=>'<p><b>'+esc(d.name)+'</b> · '+esc(d.by)+'<br>'+esc(d.diet)+' · '+esc(d.all)+'</p>').join(''):p('Nothing claimed yet. Be the first!'))}).join('')+act('menu','Refresh menu','soft')
+ return '<h3>Our Childhood Menu</h3>'+p('See what everyone is bringing before choosing your own childhood favorite.')+'<aside>Allergens are reported by contributors. These are not guarantees.</aside>'+CATS.map((c,i)=>{let ds=menu.filter(d=>d.cat===c);return '<h3>'+c+'s · '+ds.length+(settings.targets?.[i]?' / suggested '+esc(settings.targets[i]):'')+'</h3>'+(ds.length?ds.map(d=>'<p><b>'+esc(d.name)+'</b> · '+esc(d.by)+'<br>'+esc(d.diet)+' · '+esc(d.all)+'</p>').join(''):p('Still up for grabs!'))}).join('')+act('menu','Refresh menu','soft')
 }
 async function refresh(){menu=await rpc('menu',{key:step==='home'?'':key,exclude:step==='food'||step==='review'});if(step==='food')warnings()}
 function warnings(){
  r.dishes.forEach((d,i)=>{let el=$('warn'+i);if(!el)return;let m=matches(r,d,menu);el.innerHTML=m.length?'<b>Someone is already bringing something similar!</b>'+p(m.map(x=>x.name+' · '+x.by).join(', '))+act('change','Choose another dish','soft',i)+act('keep',d.ack===signature(d,m)?'✓ Keeping my dish':'Keep my dish anyway','',i):''})
 }
 function food(){
- return p(foodIntro)+act('menu','View Our Childhood Menu','soft')+p('Each guest brings at least one dish. For a shared dish, tick both names on a single contribution.')+
+ return p(foodIntro)+act('menu','View Our Childhood Menu','soft')+p('One dish each, or team up! If you’re cooking together, tick both names on one dish and remove the extra one.')+
  r.guests.map(g=>'<div class=card><b>'+esc(g.name)+'</b>'+esc(r.dishes.filter(d=>d.people.includes(g.id)).map(d=>d.name||'New dish').join(', ')||'No dish yet')+' '+act('add','Add Another Dish','soft',g.id)+'</div>').join('')+
- r.dishes.map((d,i)=>'<section id="dish'+i+'"><div class=bar><h3>'+esc(d.people.map(id=>r.guests.find(g=>g.id===id)?.name).join(' & ')||'Choose a contributor')+'</h3>'+act('delete','Remove dish','link',i)+'</div>'+multi(d,'people','Cooking together',r.guests.map(x=>x.id),r.guests.map(x=>x.name))+field(d,'name','Dish name',true)+'<div class=alert id=warn'+i+'></div>'+field(d,'cat','Category',true,CATS)+field(d,'diet','Dietary classification',true,DIETS)+field(d,'ingredients','Main ingredients',true,'area','Include sauces, toppings and garnishes.')+multi(d,'all','Declared allergens',ALL)+(d.all.includes('Other')?field(d,'other','Other allergens',true):'')+field(d,'connection','What makes this dish a childhood favorite?',false,'area')+field(d,'qty','Approximately how many tasting portions will you bring?',true,'number','Small tastes are plenty. No need for a full serving per person.')+multi(d,'serve','Serving requirements',SERVE)+(d.serve.some(v=>v!==SERVE[0])?field(d,'prep','Kitchen space, temperature and preparation instructions',false,'area'):'')+field(d,'notes','Additional dish notes',false,'area')+'<hr></section>').join('')
+ r.dishes.map((d,i)=>'<section id="dish'+i+'"><div class=bar><h3>'+esc(d.people.map(id=>r.guests.find(g=>g.id===id)?.name).join(' & ')||'Choose a contributor')+'</h3>'+act('delete','Remove dish','link',i)+'</div>'+multi(d,'people','Who’s making it?',r.guests.map(x=>x.id),r.guests.map(x=>x.name))+field(d,'name','What’s cooking?',true)+'<div class=alert id=warn'+i+'></div>'+field(d,'cat','Where does it go on the table?',true,CATS)+field(d,'diet','What kind of dish is it?',true,DIETS)+field(d,'ingredients','What goes in it?',true,'area','Include sauces, toppings and garnishes.')+multi(d,'all','Any allergens in there?',ALL)+(d.all.includes('Other')?field(d,'other','Other allergens',true):'')+field(d,'connection','What’s the story behind this one?',false,'area')+field(d,'qty','How many people can sneak a taste?',true,'number','Small tastes are plenty. No need for a full serving per person.')+multi(d,'serve','What will you need in our kitchen?',SERVE)+(d.serve.some(v=>v!==SERVE[0])?field(d,'prep','Kitchen space, temperature and preparation instructions',false,'area'):'')+field(d,'notes','Anything else we should know?',false,'area')+'<hr></section>').join('')
 }
 function logistics(){
- return p("We promise this is the boring part. We're almost done!")+field(r,'arrival','Approximate arrival time (Eastern)',true,'time')+field(r,'notes','Additional notes for the organizers',false,'area')+r.guests.map(g=>'<h3>'+esc(g.name)+'</h3>'+field(g,'stay','Are you staying overnight?',true,STAY)+(g.stay===STAY[0]?multi(g,'gear','What sleeping equipment will you need from us, if any?',GEAR)+(g.gear.includes('Other')?field(g,'equipment','Other equipment',true):''):'')+field(g,'diet','Dietary restrictions',true,RESTRICT)+field(g,'restrictions','Dietary details',g.diet==='Other')+field(g,'allergy','Do you have any food allergies or ingredients we should know about?',true,AL)+(g.allergy==='Yes'?field(g,'details','Allergy details and cross-contact concerns',true,'area'):'')).join('')
+ return p("Nearly there. Help us count pillows and make room in the fridge.")+field(r,'arrival','When should we expect you? (Eastern time)',true,'time')+field(r,'notes','Anything you want to tell us?',false,'area')+r.guests.map(g=>'<h3>'+esc(g.name)+'</h3>'+field(g,'stay','Saving you a spot in the blanket fort overnight?',true,STAY)+(g.stay===STAY[0]?multi(g,'gear','What should we keep aside for you?',GEAR)+(g.gear.includes('Other')?field(g,'equipment','What else do you need?',true):''):'')+field(g,'diet','Anything you don’t eat?',true,RESTRICT)+field(g,'restrictions','Tell us a little more',g.diet==='Other')+field(g,'allergy','Any food allergies we should know about?',true,AL)+(g.allergy==='Yes'?field(g,'details','What are you allergic to? Let us know if cross-contact is a concern too.',true,'area'):'')).join('')
 }
 function summary(edit){
  let go=x=>edit?act('jump','Edit','link',x):'';
- return '<h3>'+r.guests.length+' attending</h3>'+p(r.guests.map(g=>g.name).join(', ')+(edit?' · '+r.email:''))+go('names')+r.guests.map(g=>'<div class=card><b>'+esc(g.name)+'</b>'+(edit?thumb(g)+'Questionnaire complete ✓ '+go(g.id)+'<details><summary>Review answers</summary>'+Q.map((k,i)=>g[k]?p(questions[i+1]+' '+g[k]):'').join('')+p([g.artist,g.link].filter(Boolean).join(' '))+'</details>':'')+p(r.dishes.filter(d=>d.people.includes(g.id)).map(d=>d.name).join(', '))+p([g.stay,...(g.stay===STAY[0]?[...g.gear,g.equipment]:[]),...(edit?[g.diet,g.restrictions,g.allergy,g.allergy==='Yes'?g.details:'']:[])].filter(Boolean).join(' · '))+'</div>').join('')+'<h3>Contributions</h3>'+r.dishes.map(d=>p([d.name,names(r,d),d.cat,d.diet,d.qty+' tastes',...(edit?[d.ingredients,publicDish(r,d).all,d.connection,...d.serve,d.prep,d.notes]:[])].filter(Boolean).join(' · '))).join('')+go('food')+act('menu','View Our Childhood Menu','soft')+p('Arrival · '+r.arrival+(edit?' '+(r.notes||''):''))+go('logistics')+(edit?'Agreement & consent ✓ '+go('agreement'):'')
+ return '<h3>'+r.guests.length+' attending</h3>'+p(r.guests.map(g=>g.name).join(', ')+(edit?' · '+r.email:''))+go('names')+r.guests.map(g=>'<div class=card><b>'+esc(g.name)+'</b>'+(edit?thumb(g)+'All answered ✓ '+go(g.id)+'<details><summary>Review answers</summary>'+Q.map((k,i)=>g[k]?p(questions[i+1]+' '+g[k]):'').join('')+p([g.artist,g.link].filter(Boolean).join(' '))+'</details>':'')+p(r.dishes.filter(d=>d.people.includes(g.id)).map(d=>d.name).join(', '))+p([g.stay,...(g.stay===STAY[0]?[...g.gear,g.equipment]:[]),...(edit?[g.diet,g.restrictions,g.allergy,g.allergy==='Yes'?g.details:'']:[])].filter(Boolean).join(' · '))+'</div>').join('')+'<h3>Contributions</h3>'+r.dishes.map(d=>p([d.name,names(r,d),d.cat,d.diet,d.qty+' tastes',...(edit?[d.ingredients,publicDish(r,d).all,d.connection,...d.serve,d.prep,d.notes]:[])].filter(Boolean).join(' · '))).join('')+go('food')+act('menu','View Our Childhood Menu','soft')+p('Arrival · '+r.arrival+(edit?' '+(r.notes||''):''))+go('logistics')+(edit?'Pinky promise ✓ '+go('agreement'):'')
 }
 function render(keep=false){
  if(step==='home')return home();let y=scrollY;fields={};$('nav').innerHTML=nav();
  let title,body,button='Continue →',g=r.guests.find(x=>x.id===step),route=routes(),i=route.indexOf(step);
  switch(step){
- case 'attendance':title='RSVP';body='<h3>Adulthood is officially cancelled on December 31st. Are you in?</h3>'+act('yes','YES! Count me in.')+act('no','Unfortunately, adulthood has other plans.','soft');button='';break;
- case 'decline':title='We’ll miss you';body=field(r,'name','Your name',true)+field(r,'message','Message for the hosts',false,'area');button='Submit decline';break;
- case 'names':title='The Permission Slip';body='<h3>Assemble Your Little Troublemakers</h3>'+'<label>How many guests are coming, including yourself? *<select id=count>'+Array.from({length:settings.max},(_,j)=>'<option '+(j+1===r.guests.length?'selected':'')+'>'+(j+1)+'</option>').join('')+'</select></label>'+r.guests.map((x,j)=>field(x,'name','Guest '+(j+1)+' — Full name',true)+field(x,'display','Menu display name',false,'text','Visible on the public potluck. Defaults to your first name.')+(r.guests.length>1?act('removeGuest','Remove this guest','link',j):'')).join('')+field(r,'email','Contact email',true,'email');break;
+ case 'attendance':title='RSVP';body='<h3>Adulthood is officially cancelled on December 31st. Are you in?</h3>'+act('yes','YES! Count me in.')+act('no','Can’t make it this time.','soft');button='';break;
+ case 'decline':title='We’ll miss you';body=field(r,'name','Your name',true)+field(r,'message','Leave us a little note?',false,'area');button='Let us know';break;
+ case 'names':title='The Permission Slip';body='<h3>Who’s staying up with us?</h3>'+'<label>How many of you, counting yourself? *<select id=count>'+Array.from({length:settings.max},(_,j)=>'<option '+(j+1===r.guests.length?'selected':'')+'>'+(j+1)+'</option>').join('')+'</select></label>'+r.guests.map((x,j)=>field(x,'name','Guest '+(j+1)+' — Full name',true)+field(x,'display','What should we call you on the potluck page?',false,'text','Everyone can see this. Leave it blank to use your first name.')+(r.guests.length>1?act('removeGuest','Remove this guest','link',j):'')).join('')+field(r,'email','What’s a good email for you?',true,'email');break;
  case 'food':title='A Taste of Childhood';body=food();break;
  case 'logistics':title='A Tiny Bit of Adulting';body=logistics();break;
- case 'agreement':title="The Little People's Agreement";body='<span class=stamp>Official permission to be a child again.</span><br>'+act('all','Select All','soft')+pledges.map((x,j)=>tick('p'+j,x,r.promises[j],true)).join('')+'<hr>'+p('Joining any activity is always your choice.')+tick('consent','I agree to private storage of this RSVP, use of answers in party activities, display of approved photos at the private event and showing dish names, display names, dietary labels and declared allergens to anyone who visits the potluck. *',r.consent,true)+tick('group','I confirm that everyone included agrees to this submission and these uses. *',r.group,true);break;
+ case 'agreement':title="The Little People's Agreement";body='<span class=stamp>Official permission to be a child again.</span><br>'+act('all','Pinky promise to all eight','soft')+pledges.map((x,j)=>tick('p'+j,x,r.promises[j],true)).join('');break;
  case 'review':title='Ready to Stay Up Past Your Bedtime?';body=summary(true);button='Grant Me Permission!';break;
  case 'done':title=r.yes?'PERMISSION GRANTED!':"We'll miss you! Here's to a wonderful 2027.";body=(preview?'<div class=alert>Local rehearsal only. Nothing was sent to the hosts.</div>':'')+(r.yes?p('Your adult responsibilities have been temporarily suspended.')+'<h3>December 31, 2026</h3>'+p('See you past your bedtime!')+'<div class=grid>'+facts()+'</div>'+summary(false)+'<h3>What to bring</h3>'+packing()+act('calendar','Add Event to Calendar','soft'):'')+act('again','Edit My RSVP')+act('key','Save my edit link','soft');button='';break;
  default:title='Meet Little You!';body=profile(g)
  }
- $('app').innerHTML='<div class="wrap wizard">'+(step==='done'?'':'<small>'+(i===0?'Attendance':'Step '+(i+1)+' of '+route.length)+'</small><progress value="'+(i+1)+'" max="'+route.length+'" aria-label="RSVP progress"></progress>')+'<div class=panel><h2 tabindex="-1">'+esc(title)+'</h2><form id=flow>'+(button&&step!=='review'?'<aside>* Required</aside>':'')+body+'<div role=alert id=error></div><div class=bar>'+(step==='done'?'':act('back','← Back','link'))+(button?'<button>'+button+'</button>':'')+'</div></form></div></div>';
+ $('app').innerHTML='<div class="wrap wizard">'+(step==='done'?'':'<small>'+(i===0?'Count me in?':'Step '+(i+1)+' of '+route.length)+'</small><progress value="'+(i+1)+'" max="'+route.length+'" aria-label="RSVP progress"></progress>')+'<div class=panel><h2 tabindex="-1">'+esc(title)+'</h2><form id=flow>'+(button&&step!=='review'?'<aside>* Required</aside>':'')+body+'<div role=alert id=error></div><div class=bar>'+(step==='done'?'':act('back','← Back','link'))+(button?'<button>'+button+'</button>':'')+'</div></form></div></div>';
  if(step==='food')warnings();if(keep)window.scrollTo(0,y);else{window.scrollTo(0,0);document.querySelector('h2').focus({preventScroll:true})}draft()
 }
 async function move(to){if(to==='food'||to==='review'){if(to==='food'&&!r.initialized){r.dishes=r.guests.map(g=>dish(g.id));r.initialized=true}step=to;render();await refresh()}else{step=to;render()}}
 function changed(){request=uid();draft()}
 document.oninput=e=>{
  let t=e.target,a=t.dataset.f;if(!a||a.startsWith('pack.'))return;
- if(fields[a]){let [o,k]=fields[a];if(t.type==='checkbox'){
+ if(fields[a]){let [o,k]=fields[a];if(t.closest('.memory'))t.closest('.memory').querySelectorAll('.picks button').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.a==='skip'?'Nothing comes to mind':b.textContent)===t.value)));if(t.type==='checkbox'){
  let v=t.value;let exclusive={gear:GEAR[0],all:'None known',serve:SERVE[0]}[k];o[k]=t.checked?(v===exclusive?[v]:[...o[k].filter(x=>x!==exclusive),v]):o[k].filter(x=>x!==v);render(true)
  }else{o[k]=t.value;if(['stay','allergy'].includes(k)||k==='diet'&&step==='logistics')render(true);if(step==='food'&&k==='name'){delete o.ack;warnings()}}
  }else if(a==='permission')r.guests.find(x=>x.id===step).consent=t.checked;
  else if(/^p\d$/.test(a))r.promises[+a[1]]=t.checked;
- else r[a]=t.checked;changed()
+ else if(a==='consent')r.group=r.consent=t.checked;else r[a]=t.checked;changed()
 };
 async function upload(file,g){
  check(file.size>0&&file.size<=15*1024*1024,'Choose a photo under 15 MB.');
@@ -236,7 +259,7 @@ document.onsubmit=async e=>{e.preventDefault();if(busy)return;try{
  if(step==='review'||step==='decline')return await submit();
  if(step==='attendance')return;
  if(step==='food'){working('Checking the latest menu…');await refresh();working()}
- validate(r,settings.max,menu,step);let a=routes();await move(a[a.indexOf(step)+1])
+ if(step==='agreement')r.group=r.consent=r.guests.every(x=>x.consent===true);validate(r,settings.max,menu,step);let a=routes();await move(a[a.indexOf(step)+1])
  }catch(e){error(e)}};
 function calendar(){
  let ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Past Our Bedtime//EN','BEGIN:VEVENT','UID:pastourbedtime2027@invitation','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART;TZID=America/Detroit:20261231T180000',...(settings.end?['DTEND;TZID=America/Detroit:'+settings.end]:[]),'SUMMARY:Past Our Bedtime','LOCATION:'+settings.location.replaceAll(',','\\,'),'END:VEVENT','END:VCALENDAR',''].join('\r\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='Past-Our-Bedtime.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
@@ -261,8 +284,10 @@ document.onclick=async e=>{
  if(!confirm('Remove this profile, photo and individual contributions from the draft?'))return;
  const id=r.guests[+i].id;r.guests.splice(+i,1);r.dishes=r.dishes.filter(d=>{d.people=d.people.filter(x=>x!==id);return d.people.length});r.group=false;break}
  case 'jump':return await move(i);
- case 'skip':g[i]='Nothing comes to mind';break;
- case 'color':g.color=i;break;
+ case 'skip':case 'pick':{
+ const [k,j]=i.split(':'),value=a==='skip'?'Nothing comes to mind':picks[k][+j],input=t.closest('.memory').querySelector('input');
+ input.value=value;input.dispatchEvent(new Event('input',{bubbles:true}));
+ t.closest('.picks').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===t)));return}
  case 'remove':delete g.photo;g.consent=false;break;
  case 'all':r.promises.fill(true);break;
  case 'add':r.dishes.push(dish(i));changed();render(true);return $('dish'+(r.dishes.length-1)).scrollIntoView();
@@ -282,5 +307,6 @@ const editMatch=location.hash.match(/^#edit=([a-f0-9]{64})$/);
 if(editMatch)history.replaceState(null,'',location.href.split('#')[0]);
 rpc('settings').then(v=>{settings=v;if(step==='home')$('facts').innerHTML=facts()}).catch(()=>{});
 if(editMatch)restore(editMatch[1],false).catch(error);
+
 
 </script></html>
