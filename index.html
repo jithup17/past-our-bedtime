@@ -13,24 +13,26 @@ h2,h3{font-family:"Arial Black",Impact,sans-serif;font-weight:900;font-style:ita
 #nav{display:flex;gap:16px;align-items:center}header .link{color:#fff2cf}button.link:hover{color:#d96734}header b{font:italic 700 22px Georgia;text-transform:none;letter-spacing:-.6px}header:after{display:none}header{border-bottom:1px solid #fff2cf40}.night .link{color:#ffdf87}.night .hero{padding-top:32px}.paper p{font:18px/1.48 Georgia}
 @media(max-width:680px){header{justify-content:center;gap:2px;padding:10px 3%}#nav{gap:10px}header b{display:none}#nav button{font-size:14px}.hero{padding-top:16px}.paper p{font-size:17px}}
 h3.chapter{margin-top:32px;padding-top:20px;border-top:2px dashed #dd9b52;color:#893328;font-size:24px}.picks{display:flex;flex-wrap:wrap;gap:6px}.picks button.soft,.picks button.link{font:600 14px "Trebuchet MS",sans-serif;padding:8px 11px;margin:0;min-height:42px;border-radius:18px;box-shadow:none;border:1px solid #a89169}.picks button.link{border-style:dashed}.picks button[aria-pressed=true]{background:#124e53;color:white}.memory{margin-bottom:24px}.memory label{font-size:18px;line-height:1.35}.memory input{margin:8px 0}.memory .hint{margin-top:4px}
+ .house{margin:48px 0 24px;background:#142d56;color:#fff3d7;padding:clamp(22px,4vw,48px);border-radius:18px;box-shadow:5px 6px #ed744d}.house h2{color:#ffcc55;text-shadow:2px 2px #722a30}.house ol{padding-left:24px;margin-bottom:0}.house li{padding:7px}.house li::marker,.house b{color:#ffd267;font-weight:700}
+.wizard.rewind:before{display:none}.rewind{padding:18px 0}.rewind .panel{margin:8px 0;padding:clamp(16px,3vw,28px)}.rewind .panel:before{display:none}.rewind h2{font-size:clamp(25px,4vw,34px);margin:4px 0 12px}.memory label{font:bold clamp(21px,3vw,27px)/1.18 Georgia;margin:16px 0}.memory .hint{font:15px/1.35 'Trebuchet MS',sans-serif}.rewind .picks{margin:10px 0}.rewind .picks button[aria-pressed=true]{background:#0c625e;color:white}.rewind .memory{margin:0}.rewind .memory input{margin-top:14px}.relic{width:100%;height:clamp(110px,20vh,186px);background:radial-gradient(ellipse at 50% 115%,#a55155,#432646 52%,#162b51);border-radius:12px;display:block}.film{overflow:hidden;margin:8px 0 0}.pledge{font:italic 23px/1.5 Georgia}.panel section.dish{border-top:2px dashed #c56b41;margin:24px 0}.panel section.dish h3{margin-bottom:0}.picks button.link{font-size:14px}.namebar{color:#8e3827;font-weight:bold}.rewind progress{height:11px}.panel .memory .picks button{min-height:44px}
 </style>
 <div id=notice></div><header><b>Past Our Bedtime</b><div id=nav></div></header>
 <main id=app></main><footer>Past Our Bedtime · NYE 2027 <span id=save></span></footer>
 <dialog id=modal></dialog><div id=busy role=status hidden></div>
 <template id=home><div class=night><div class=hero><div><div class="cover"><img class=scene src="theme.png" alt="A game of gully cricket between the corner candy shop and a television playing cartoons."><h1>Past Our<br>Bedtime<span>When We Were Little</span></h1></div><div class=tag>December 31, 2026 · 6 PM</div><p>Growing older is inevitable. Growing up is optional.</p><button data-a=start>RSVP ↗</button> <button class=link data-a=menu>See the potluck</button></div>
 <div class=paper><p>This NewYear's Eve, we're going back to being little.</p><p>Somewhere along the way, we became adults. We started worrying more, laughing a little less, and thinking twice before doing things simply because they made us happy.</p><p>For 2027, we want to rediscover a little of that freedom, innocence, curiosity and the joy of doing absolutely ridiculous things without caring what anyone thinks.</p><p>So, for one night, adulthood is officially cancelled.</p><p>We're building a giant fort, eating our childhood favorites, playing the games we grew up with and staying up way past our bedtime.</p><p>Let's enter 2027 a little less grown-up.</p></div></div></div>
-<div class=wrap><small>01 / Your invitation</small><h2>One night off from growing up.</h2><div id=facts class=grid></div><div class=split><div><h2>What to bring</h2><p>Pack for a night of staying up far too late.</p>
+<div class=wrap><small>01 / Your invitation</small><h2>One night off from growing up.</h2><div id=facts class=grid></div><section class=house><small>House rules · 31 December</small><h2>Don’t be a spoilsport!</h2><ol><li><b>PJs only.</b> If you can sleep in it, you’re dressed for the occasion.</li><li><b>One childhood favourite per person.</b> Two of you coming? Bring two dishes you loved as kids. Little tasting portions are perfect.</li><li><b>Cheer louder than you complain.</b> Sit out a round if you like. Heckling the umpire is reserved for bad calls in gully cricket.</li><li><b>Leave “I’m too old for this” at the door.</b> We checked. You’re not.</li></ol></section><div class=split><div><h2>What to bring</h2><p>Pack for a night of staying up far too late.</p>
 <svg viewBox="0 0 320 150" width="80%" aria-hidden="true" stroke="#252243" stroke-width="3"><g transform="rotate(-9 140 70)"><rect x="19" y="34" width="190" height="98" rx="18" fill="#7ac7ba"/><rect x="34" y="49" width="160" height="70" rx="16" fill="#fff2cf"/><path d="M40 70h148m-148 24h148" stroke-dasharray="7 4"/></g><path fill="#f29486" d="M164 31Q245 49 300 15L295 111Q222 96 171 123Z"/><path fill="#ffda5a" d="M226 42l9 17 20-1-14 14 6 18-19-9-16 11 3-20-15-11 20-2z"/></svg></div><div id=packing></div></div>
 <h2>What to expect</h2><div class=grid><div class=card><b>The Great Fort Project</b>A giant blanket fort built together.</div><div class=card><b>The Pocket Money Shop</b>The candies, snacks and treats we grew up loving.</div><div class=card><b>The Backbenchers' League</b>Hand cricket, book cricket, pen fights and the games we played when we were supposed to be studying.</div><div class=card><b>The Recess Olympics</b>Childhood toys, silly challenges and questionable competitive spirit.</div><div class=card><b>Create Something Badly</b>Because being good at something is not a prerequisite for enjoying it.</div><div class=card><b>A Taste of Childhood</b>A dinner made up of everyone's childhood favorites.</div><div class=card><b>The Midnight Maggi Club</b>Because staying up late and eating Maggi never gets old.</div></div><button data-a=start>RSVP ↗</button> <button class=soft data-a=menu>See the potluck</button> <button class=link data-a=edit>Edit my RSVP</button></div></template>
 <script>
 const CATS=['Appetizer','Main Course','Snack','Dessert','Beverage'],
 DIETS=['Vegetarian','Vegan','Contains Egg','Non-vegetarian'],
 ALL=['Milk or dairy','Eggs','Peanuts','Tree nuts','Wheat','Soy','Sesame','Fish','Shellfish','Beans or legumes','Other','None known','Unsure'],
-SERVE=['Ready to serve','Needs reheating','Needs refrigeration','Needs freezing','Needs final assembly','Needs cooking on-site'],
+SERVE=['Ready to serve','Needs reheating','Needs refrigeration','Needs freezing','Needs final assembly','Needs cooking on-site','Oven','Fridge','Stove','Nothing'],
 GEAR=["Nothing. I'm bringing my own.",'Travel bed or air mattress','Pillow','Comforter','Blanket','Other'],
-RESTRICT=['None','Vegetarian','Vegan','Avoids eggs','Other'],
+RESTRICT=['None','Vegetarian','Vegan','Avoids eggs','Other','Vegetarian + eggs','Everything'],
 STAY=["Yes, I'm staying past my bedtime.","No, I'll be heading home later."],
-AL=['No known food allergies','Yes'],REQUIRED=['tv','song','game','school','snack','dream','try'],
+AL=['No known food allergies','Yes'],REQUIRED=['tv','song','game','snack','dream','try'],
 KEYS=['nick','town','tv','song','artist','link','game','school','snack','dream','toy','try','subject','hero','ice','lunch','color'];
 function normalize(s){return String(s).normalize('NFKC').toLowerCase().trim().replace(/\bveggie\b|\bvegetable\b/g,'veg').replace(/[^\p{L}\p{M}\p{N}]/gu,'').replace(/s$/,'')}
 function similar(a,b){
@@ -67,24 +69,50 @@ function validate(r,max,menu,through){
  let seen=new Set(ids);
  for(let d of r.dishes){
  scalar(d);check(validId(d.id)&&!seen.has(d.id)&&many(d.people,ids)&&new Set(d.people).size===d.people.length,'Check dish contributors.');seen.add(d.id);
- check(text(d.name)&&normalize(d.name)&&one(d.cat,CATS)&&one(d.diet,DIETS)&&text(d.ingredients)&&many(d.all,ALL,'None known')&&(!d.all.includes('Other')||text(d.other))&&many(d.serve,SERVE,'Ready to serve')&&Number.isInteger(+d.qty)&&+d.qty>0&&+d.qty<=10000,'Check dish details, tasting portions, allergens and serving needs.');
+ check(text(d.name)&&normalize(d.name)&&one(d.cat,CATS)&&one(d.diet,DIETS)&&many(d.all,ALL,'None known')&&(!d.all.includes('Other')||text(d.other))&&many(d.serve,SERVE,'Ready to serve')&&(!d.serve.includes('Nothing')||d.serve.length===1),'Choose a dish, category, food type, allergens and kitchen needs for each person.');
  let m=matches(r,d,menu);check(!m.length||signature(d,m)===d.ack,'Menu changed or similar dish found. Review '+d.name+' and confirm your choice.')
  }
  if(through==='food')return;
- check(/^([01]\d|2[0-3]):[0-5]\d$/.test(r.arrival),'Enter an arrival time.');
  for(let g of r.guests)check(one(g.stay,STAY)&&(g.stay!==STAY[0]||many(g.gear,GEAR,GEAR[0])&&(!g.gear.includes('Other')||text(g.equipment)))&&one(g.diet,RESTRICT)&&(g.diet!=='Other'||text(g.restrictions))&&one(g.allergy,AL)&&(g.allergy!=='Yes'||text(g.details)),'Check sleeping arrangements and dietary details for '+g.name);
  if(through==='logistics')return;
- check(r.consent===true&&r.group===true&&Array.isArray(r.promises)&&r.promises.length===8&&r.promises.every(v=>v===true),'Please complete the agreement.')
+ check(r.consent===true&&r.group===true&&(r.pledge===true||(Array.isArray(r.promises)&&r.promises.length===8&&r.promises.every(v=>v===true))),'Please complete the agreement.')
 }
 function prepare(r){
  if(!r.yes)return {yes:false,name:r.name,message:r.message||'',guests:[],dishes:[]};
  const pick=(o,keys)=>Object.fromEntries(keys.filter(k=>Object.hasOwnProperty.call(o,k)).map(k=>[k,o[k]]));
- const a=pick(r,['yes','email','arrival','notes','consent','group','promises']);
+ const a=pick(r,['yes','email','consent','group','pledge','promises']);
  a.guests=r.guests.map(g=>{let x=pick(g,['id','name','display','photo','consent',...KEYS,'stay','gear','equipment','diet','restrictions','allergy','details']);if(x.stay!==STAY[0])x.gear=[];if(!x.gear.includes('Other'))delete x.equipment;if(x.allergy!=='Yes')delete x.details;return x});
  a.dishes=r.dishes.map(d=>{let x=pick(d,['id','name','people','cat','diet','ingredients','all','other','connection','qty','serve','prep','notes','ack']);if(!x.all.includes('Other'))delete x.other;if(x.serve.includes('Ready to serve'))delete x.prep;return x});return a
 }
 
-const questions=["Got a photo of little you?", "What did everyone call you back then?", "Where was home when you were ten?", "You\u2019ve got the remote all to yourself. What\u2019s on?", "Which song takes you straight back to being ten?", "Someone\u2019s yelling \u201cCome down and play!\u201d What are you playing?", "The teacher turns to the blackboard. What game starts on the last bench?", "You\u2019ve got \u20b95 and the whole corner shop to choose from. What\u2019s the first thing you buy?", "At eight, what did you think you\u2019d be doing for a living by now?", "Which toy would\u2019ve made you the happiest kid on the street?", "If we all agreed to be terrible at it together, what would you finally try?", "Which class did you actually look forward to?", "Whose superpowers or secret gadgets did you want?", "Here comes the ice cream cart. What are you getting?", "What was in your lunchbox on the days everyone wanted a bite?", "Which colour in your crayon box wore down to a tiny stub?"], pack=["Your comfiest PJs.", "Your favorite travel bed or air mattress.", "Your comforter.", "Your favorite pillows.", "A blanket to contribute to our giant fort.", "A dish you absolutely loved growing up.", "Your willingness to be a little ridiculous."], pledges=["I promise to arrive in my comfiest PJs.", "I'll bring my travel bed, pillows, comforter and a blanket for our giant fort, or arrange a spare with the hosts.", "I'll bring a little taste of my childhood.", "I'll leave work talk and adult responsibilities at the door.", "I promise not to say, \u201cI'm too old for this.\u201d", "I understand that being good at something is NOT a prerequisite for having fun.", "I will respect everyone's boundaries and comfort.", "I'll enter 2027 a little less grown-up."], privacy="", intro="Quick, before you overthink it. Tap a favourite or type your own. A word or two is plenty.", foodIntro="Which dish would you happily eat straight out of the lunchbox before first period? Bring that. Homemade or picked up on the way, we\u2019re eating it either way.";
+const questions=["Can we see little you?", "What did your friends call you back then?", "You finally got the TV remote. What\u2019s on?", "Which song takes you straight back to being ten?", "You\u2019ve got \u20b95. What are you buying at the corner shop?", "Everyone\u2019s downstairs waiting for you. What are we playing?", "At eight, what did you think you\u2019d be doing for a living by now?", "Which toy would\u2019ve made you the happiest kid on the street?", "If nobody was judging, what would you love to try just once?"], pack=["Your comfiest PJs.", "Your favorite travel bed or air mattress.", "Your comforter.", "Your favorite pillows.", "A blanket to contribute to our giant fort.", "One dish per person that you loved as a kid.", "Your willingness to be a little ridiculous."], privacy="", intro="One old photo, eight quick questions. First answers count!", foodIntro="Everyone brings one dish they loved as a kid. Think school-canteen bread pizza, lemon rice you traded your lunch for, or noodles from that one street cart. Homemade or picked up on the way, small tastes are plenty.";
+function keepsake(k){
+ const navy='#201831',gold='#ffc94c',red='#ed5941',mint='#64cdb2',paper='#fff0c2',blue='#429fd0',colors=[red,gold,mint,blue,'#fd97a7'];
+ const rect=(x,y,w,h,c,r=5)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>',circle=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>',path=(d,c='none')=>'<path d="'+d+'" fill="'+c+'"/>',type=(x,y,t,size=14,c=navy)=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" stroke="none" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="bold" font-size="'+size+'">'+t+'</text>',repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),turn=(deg,x,y,s)=>'<g transform="rotate('+deg+' '+x+' '+y+')">'+s+'</g>';
+ let art='';
+ switch(k){
+ case 'photo':
+ art=turn(-9,155,91,rect(60,39,185,101,navy,14)+rect(60,53,185,62,red,2)+rect(82,25,28,15,gold)+rect(188,31,44,25,paper)+circle(148,87,47,paper)+circle(148,87,39,navy)+circle(148,87,28,blue)+circle(148,87,19,navy)+circle(138,78,8,paper)+type(90,83,'35 mm',12,paper))+turn(10,270,100,rect(229,46,92,105,paper,2)+rect(237,54,76,78,mint,1)+circle(274,85,19,gold)+path('M241 128Q274 82 309 128',red)+type(275,145,'1996',11));break;
+ case 'nick':
+ art=turn(-6,185,90,rect(62,32,236,114,red,18)+rect(67,68,226,64,paper,6)+type(180,57,'HELLO, MY NAME IS',17,paper)+type(180,111,'Chintu?',34)+circle(281,43,6,gold))+turn(18,273,119,rect(202,114,131,13,gold,2)+path('M202 114l-23 6 23 7z',paper)+rect(306,114,12,13,red,0));break;
+ case 'tv':
+ art=path('M145 11l28 27 39-30')+circle(145,11,4,gold)+circle(212,8,4,gold)+rect(83,133,25,22,navy)+rect(242,133,25,22,navy)+rect(60,32,235,114,'#bc6234',16)+rect(72,42,167,92,navy,18)+rect(79,48,153,80,mint,15)+'<clipPath id="tube">'+rect(79,48,153,80,navy,15)+'</clipPath><g clip-path="url(#tube)" stroke="none">'+repeat(6,i=>rect(79+i*26,48,27,80,[gold,mint,blue,red,paper,'#dc76ac'][i],0))+'</g>'+rect(100,68,110,40,paper,7)+type(155,94,'CH  09',21)+circle(265,59,15,gold)+circle(265,95,13,paper)+path('M259 66l12-14m-12 50 12-14M249 119h31m-31 7h31')+turn(13,300,105,rect(288,60,31,94,navy)+circle(302,72,5,red)+repeat(4,i=>rect(294,84+15*i,18,8,paper,2)));break;
+ case 'song':
+ art=turn(-6,178,83,rect(71,22,218,131,navy,11)+rect(80,31,200,91,paper,6)+rect(82,55,196,37,red,0)+type(177,49,'SIDE A    •    90s MIX',15)+rect(114,64,132,40,navy,19)+circle(136,84,15,paper)+circle(224,84,15,paper)+circle(136,84,6,navy)+circle(224,84,6,navy)+rect(158,75,44,16,mint)+path('M110 152l10-25h120l10 25z','#847080')+circle(136,141,5,navy)+circle(223,141,5,navy))+type(40,82,'♫',43,gold)+type(318,58,'♪',36,mint);break;
+ case 'snack':
+ art=rect(64,27,234,120,'#80422b')+rect(74,43,214,89,'#382033')+rect(48,129,266,23,mint)+repeat(4,j=>rect(80+j*51,72,43,56,paper,10)+repeat(12,i=>circle(88+j*51+i%3*13,119-12*Math.floor(i/3),6,colors[(i+j)%5]))+rect(81+j*51,65,41,10,red,3))+repeat(10,i=>path('M'+(50+26*i)+' 17h26v26q-13 21-26 0z',i%2?red:paper))+circle(301,118,31,gold)+type(301,126,'₹5',23);break;
+ case 'game':
+ art=repeat(3,j=>rect(164+19*j,50,10,100,gold,2))+rect(162,43,25,7,paper,1)+rect(189,43,24,7,paper,1)+turn(27,103,83,rect(96,5,14,64,mint)+rect(81,53,44,109,'#eda24b',8)+rect(84,54,36,101,paper,6)+rect(85,63,34,42,red)+type(102,91,'99',19,paper))+circle(260,119,30,red)+path('M240 98q38 10 41 41M245 94q38 11 41 41')+path('M40 151h264');break;
+ case 'dream':
+ art=repeat(3,i=>circle(145-i*23,134+i*8,16-i*3,paper))+turn(32,184,77,path('M159 83l-26 41 33-6h38l30 6-25-41',red)+path('M158 114Q139 51 184 7Q228 51 210 114Z',paper)+path('M163 37L184 7l21 30z',red)+circle(184,67,17,blue)+circle(179,62,6,paper)+path('M166 117l18 43 17-43',gold)+rect(156,105,56,12,mint))+type(75,72,'★',42,gold)+type(284,126,'✦',35,paper);break;
+ case 'toy':
+ art=turn(-8,180,88,rect(107,10,145,147,red,24)+rect(119,19,121,101,blue,18)+path('M156 109V61m45 48V52')+repeat(7,i=>'<circle cx="'+[156,201,156,137,185,218,173][i]+'" cy="'+[97,89,74,47,37,57,56][i]+'" r="10" fill="none" stroke="'+[gold,red,mint,paper,gold,red,mint][i]+'" stroke-width="5"/>')+circle(132,137,13,gold)+circle(226,137,13,gold)+type(179,141,'RINGS',13,paper));break;
+ case 'try':
+ art=path('M154 133C100 190 26 104 64 77s4 67 133 66 113-38 135-12')+turn(36,176,86,rect(159,55,34,94,navy,12)+rect(159,85,34,46,red,4)+rect(169,94,13,20,gold)+circle(176,48,40,paper)+path('M142 32h68m-70 13h72m-71 13h70M157 15v60m13-65v67m13-66v66m13-61v58')+rect(138,61,76,12,mint))+type(95,54,'♪',44,gold)+type(272,90,'♫',41,mint);break;
+ }
+ return '<svg class="relic" viewBox="0 0 360 170" aria-hidden="true" stroke="'+navy+'" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">'+repeat(10,i=>type(i%2?333-i*3:15+i*4,15+(i*43)%143,'✦',10+i%4*3,i%2?paper:gold))+'<ellipse cx="180" cy="154" rx="100" ry="7" fill="#181329" stroke="none"/>'+art+'</svg>'
+}
+
 'use strict';
 const $=id=>document.getElementById(id),uid=()=>crypto.randomUUID().replaceAll('-',''),esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),bytes=b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0)),b64=b=>{let s='';for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode(...b.slice(i,i+8192));return btoa(s)},encoded=s=>new TextEncoder().encode(s);
 let key='',settings={},r,step='home',menu=[],pics={},rev=0,request='',busy=false,generation=0;
@@ -131,17 +159,48 @@ function home(){
 }
 function personalLink(){return location.href.split('#')[0]+'#edit='+key}
 function codeBox(){show('<h3>Your private edit link</h3>'+p('Keep this link handy if plans change. It’s just for you.')+'<input aria-label="Private edit link" readonly id=secret value="'+esc(personalLink())+'">'+act('copy','Copy link')+act('close','Done','soft'))}
-function routes(){return r.yes?['attendance','names',...r.guests.map(g=>g.id),'food','logistics','agreement','review']:['attendance','decline']}
+function routes(){return r.yes?['attendance','names',...r.guests.flatMap(g=>[g.id,...Q.map(k=>g.id+'.'+k)]),'food','logistics','agreement','review']:['attendance','decline']}
 let fields={};
 function field(o,k,l,req=false,type='text',help=''){
  const a='f'+Object.keys(fields).length;fields[a]=[o,k];let v=o[k]??'',attr=' data-f="'+a+'" '+(req?'required ':'')+'maxlength="500" ';
- let html=Array.isArray(type)?'<select '+attr+'><option value="">Choose…</option>'+type.map(x=>'<option '+(v===x?'selected':'')+'>'+esc(x)+'</option>').join('')+'</select>':type==='area'?'<textarea '+attr+'>'+esc(v)+'</textarea>':'<input '+attr+' type="'+type+'" '+(type==='number'?'min="1" max="10000"':type==='text'?'pattern=".*\\S.*"':'')+' value="'+esc(v)+'">';
+ let html=Array.isArray(type)?'<select '+attr+'><option value="">Choose…</option>'+type.map((x,i)=>'<option value="'+esc(x)+'" '+(v===x?'selected':'')+'>'+esc(type===STAY?sleepLabels[i]:x)+'</option>').join('')+'</select>':type==='area'?'<textarea '+attr+'>'+esc(v)+'</textarea>':'<input '+attr+' type="'+type+'" '+(type==='number'?'min="1" max="10000"':type==='text'?'pattern=".*\\S.*"':'')+' value="'+esc(v)+'">';
  return '<label>'+esc(l)+(req?' *':' (optional)')+(help?'<span class=hint>'+esc(help)+'</span>':'')+html+'</label>'
 }
 function multi(o,k,label,values,labels=values){
  const a='f'+Object.keys(fields).length;fields[a]=[o,k];return '<fieldset><legend>'+esc(label)+' *</legend><div class=choices>'+values.map((v,i)=>'<label><input type=checkbox data-f="'+a+'" value="'+esc(v)+'" '+(o[k].includes(v)?'checked':'')+'>'+esc(labels[i])+'</label>').join('')+'</div></fieldset>'
 }
-const Q=['nick','town','tv','song','game','school','snack','dream','toy','try','subject','hero','ice','lunch','color'];
+const Q=['nick','tv','song','snack','game','dream','toy','try'];
+const diets=['Everything','Vegetarian','Vegetarian + eggs','Vegan','Other'];
+const kitchen=['Nothing','Oven','Fridge','Stove'];
+const kitchenLabels=['Nothing, it’s ready','Oven','Fridge','Stove'];
+const sleepLabels=['Obviously. I’ve already packed my pillow.','I’ll stay late, but I’m going home.'];
+function keepsake(k){
+ const navy='#201831',gold='#ffc94c',red='#ed5941',mint='#64cdb2',paper='#fff0c2',blue='#429fd0',colors=[red,gold,mint,blue,'#fd97a7'];
+ const rect=(x,y,w,h,c,r=5)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>',circle=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>',path=(d,c='none')=>'<path d="'+d+'" fill="'+c+'"/>',type=(x,y,t,size=14,c=navy)=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" stroke="none" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="bold" font-size="'+size+'">'+t+'</text>',repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),turn=(deg,x,y,s)=>'<g transform="rotate('+deg+' '+x+' '+y+')">'+s+'</g>';
+ let art='';
+ switch(k){
+ case 'photo':
+ art=turn(-9,155,91,rect(60,39,185,101,navy,14)+rect(60,53,185,62,red,2)+rect(82,25,28,15,gold)+rect(188,31,44,25,paper)+circle(148,87,47,paper)+circle(148,87,39,navy)+circle(148,87,28,blue)+circle(148,87,19,navy)+circle(138,78,8,paper)+type(90,83,'35 mm',12,paper))+turn(10,270,100,rect(229,46,92,105,paper,2)+rect(237,54,76,78,mint,1)+circle(274,85,19,gold)+path('M241 128Q274 82 309 128',red)+type(275,145,'1996',11));break;
+ case 'nick':
+ art=turn(-6,185,90,rect(62,32,236,114,red,18)+rect(67,68,226,64,paper,6)+type(180,57,'HELLO, MY NAME IS',17,paper)+type(180,111,'Chintu?',34)+circle(281,43,6,gold))+turn(18,273,119,rect(202,114,131,13,gold,2)+path('M202 114l-23 6 23 7z',paper)+rect(306,114,12,13,red,0));break;
+ case 'tv':
+ art=path('M145 11l28 27 39-30')+circle(145,11,4,gold)+circle(212,8,4,gold)+rect(83,133,25,22,navy)+rect(242,133,25,22,navy)+rect(60,32,235,114,'#bc6234',16)+rect(72,42,167,92,navy,18)+rect(79,48,153,80,mint,15)+'<clipPath id="tube">'+rect(79,48,153,80,navy,15)+'</clipPath><g clip-path="url(#tube)" stroke="none">'+repeat(6,i=>rect(79+i*26,48,27,80,[gold,mint,blue,red,paper,'#dc76ac'][i],0))+'</g>'+rect(100,68,110,40,paper,7)+type(155,94,'CH  09',21)+circle(265,59,15,gold)+circle(265,95,13,paper)+path('M259 66l12-14m-12 50 12-14M249 119h31m-31 7h31')+turn(13,300,105,rect(288,60,31,94,navy)+circle(302,72,5,red)+repeat(4,i=>rect(294,84+15*i,18,8,paper,2)));break;
+ case 'song':
+ art=turn(-6,178,83,rect(71,22,218,131,navy,11)+rect(80,31,200,91,paper,6)+rect(82,55,196,37,red,0)+type(177,49,'SIDE A    •    90s MIX',15)+rect(114,64,132,40,navy,19)+circle(136,84,15,paper)+circle(224,84,15,paper)+circle(136,84,6,navy)+circle(224,84,6,navy)+rect(158,75,44,16,mint)+path('M110 152l10-25h120l10 25z','#847080')+circle(136,141,5,navy)+circle(223,141,5,navy))+type(40,82,'♫',43,gold)+type(318,58,'♪',36,mint);break;
+ case 'snack':
+ art=rect(64,27,234,120,'#80422b')+rect(74,43,214,89,'#382033')+rect(48,129,266,23,mint)+repeat(4,j=>rect(80+j*51,72,43,56,paper,10)+repeat(12,i=>circle(88+j*51+i%3*13,119-12*Math.floor(i/3),6,colors[(i+j)%5]))+rect(81+j*51,65,41,10,red,3))+repeat(10,i=>path('M'+(50+26*i)+' 17h26v26q-13 21-26 0z',i%2?red:paper))+circle(301,118,31,gold)+type(301,126,'₹5',23);break;
+ case 'game':
+ art=repeat(3,j=>rect(164+19*j,50,10,100,gold,2))+rect(162,43,25,7,paper,1)+rect(189,43,24,7,paper,1)+turn(27,103,83,rect(96,5,14,64,mint)+rect(81,53,44,109,'#eda24b',8)+rect(84,54,36,101,paper,6)+rect(85,63,34,42,red)+type(102,91,'99',19,paper))+circle(260,119,30,red)+path('M240 98q38 10 41 41M245 94q38 11 41 41')+path('M40 151h264');break;
+ case 'dream':
+ art=repeat(3,i=>circle(145-i*23,134+i*8,16-i*3,paper))+turn(32,184,77,path('M159 83l-26 41 33-6h38l30 6-25-41',red)+path('M158 114Q139 51 184 7Q228 51 210 114Z',paper)+path('M163 37L184 7l21 30z',red)+circle(184,67,17,blue)+circle(179,62,6,paper)+path('M166 117l18 43 17-43',gold)+rect(156,105,56,12,mint))+type(75,72,'★',42,gold)+type(284,126,'✦',35,paper);break;
+ case 'toy':
+ art=turn(-8,180,88,rect(107,10,145,147,red,24)+rect(119,19,121,101,blue,18)+path('M156 109V61m45 48V52')+repeat(7,i=>'<circle cx="'+[156,201,156,137,185,218,173][i]+'" cy="'+[97,89,74,47,37,57,56][i]+'" r="10" fill="none" stroke="'+[gold,red,mint,paper,gold,red,mint][i]+'" stroke-width="5"/>')+circle(132,137,13,gold)+circle(226,137,13,gold)+type(179,141,'RINGS',13,paper));break;
+ case 'try':
+ art=path('M154 133C100 190 26 104 64 77s4 67 133 66 113-38 135-12')+turn(36,176,86,rect(159,55,34,94,navy,12)+rect(159,85,34,46,red,4)+rect(169,94,13,20,gold)+circle(176,48,40,paper)+path('M142 32h68m-70 13h72m-71 13h70M157 15v60m13-65v67m13-66v66m13-61v58')+rect(138,61,76,12,mint))+type(95,54,'♪',44,gold)+type(272,90,'♫',41,mint);break;
+ }
+ return '<svg class="relic" viewBox="0 0 360 170" aria-hidden="true" stroke="'+navy+'" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">'+repeat(10,i=>type(i%2?333-i*3:15+i*4,15+(i*43)%143,'✦',10+i%4*3,i%2?paper:gold))+'<ellipse cx="180" cy="154" rx="100" ry="7" fill="#181329" stroke="none"/>'+art+'</svg>'
+}
+
 const picks={
  tv:['Tom & Jerry','Scooby-Doo','Shaktimaan','DuckTales','The Jungle Book'],
  game:['Gully cricket','Hide-and-seek','Seven stones','Carrom','Skipping'],
@@ -156,20 +215,21 @@ const picks={
  lunch:['Lemon rice','Aloo paratha','Bread pizza','Idli with podi'],
  color:['Red','Blue','Green','Yellow','Purple','Pink','Orange']
 };
-const hints={nick:'Even if only one person still gets away with calling you that.',song:'Film song, cartoon intro, that one ad jingle… any language goes.',try:'Something you’ve been a bit shy to try. You’re allowed to pass.'};
+const hints={nick:'Even if only one person still gets away with it.',song:'Film song, cartoon intro, that one ad jingle… any language goes.',try:'Something you’ve been a little shy to try. No pressure.'};
 function memoryField(g,k,i){
- let head=({tv:'After school',school:'Backbench business',dream:'Big plans',subject:'Quick, last five!'})[k];
- let answer=field(g,k,questions[i+1],REQUIRED.includes(k),'text',hints[k]);
- let choices=(picks[k]||[]).map((word,j)=>act('pick',word,'soft',k+':'+j)).join('');
- let extra=k==='song'?'<details><summary>Know the movie or have a link?</summary>'+field(g,'artist','Movie, album or singer')+field(g,'link','YouTube or Spotify link',false,'url')+'</details>':'';
- return (head?'<h3 class=chapter>'+head+'</h3>':'')+'<div class=memory>'+answer+'<div class=picks>'+choices+(REQUIRED.includes(k)?act('skip','Pass','link',k):'')+'</div>'+extra+'</div>'
+ const left=Q.length-i-1;
+ const status=left===0?'Last one!':left===3?'Three more after this and you’re free to go play.':(i+1)+' of '+Q.length;
+ const answer=field(g,k,questions[i+1],true,'text',hints[k]);
+ const choices=(picks[k]||[]).map((word,j)=>act('pick',word,'soft',k+':'+j)).join('');
+ return '<div class="namebar">'+esc(g.name)+' · '+status+'</div>'+keepsake(k)+'<div class=memory>'+answer+'<div class=picks>'+choices+act('skip','My memory has expired','link',k)+'</div></div>'
 }
 function thumb(g){return g.photo&&pics[g.photo]?'<img class=thumb alt="Childhood photo of '+esc(g.name)+'" src="'+pics[g.photo]+'">':''}
-function complete(g){return !!(g.photo&&g.consent&&REQUIRED.every(k=>g[k]?.trim()))}
+
 function escName(g){return g.name.trim().split(/\s+/)[0]}
 function profile(g){
- 
- return '<small>'+r.guests.map(x=>esc(x.name)+(complete(x)?' ✓':x===g?' ●':'')).join(' · ')+'</small><h3>Little '+esc(g.name.trim().split(/\s+/)[0])+'</h3><label>'+esc(questions[0])+' *<span class=hint>Somewhere around ages 3 to 10. Bonus points for a spectacular haircut.</span><input id=file type=file accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif"></label><div role=status id=photoStatus>'+(g.photo?thumb(g)+'Looking good! '+act('remove','Pick a different one','link'):'Up to 15 MB. A phone photo of an old print works too.')+'</div>'+tick('permission',escName(g)+' is happy for us to share this photo and these answers with the gang at the party. *',g.consent,true)+p(intro)+Q.map((k,i)=>memoryField(g,k,i)).join('')
+ const ix=r.guests.indexOf(g),k=step.split('.')[1];
+ if(k)return memoryField(g,k,Q.indexOf(k));
+ return '<div class=namebar>'+esc(g.name)+(r.guests.length>1?' · Guest '+(ix+1)+' of '+r.guests.length:'')+'</div>'+keepsake('photo')+'<label>'+esc(questions[0])+' *<span class=hint>One old photo, eight quick questions. Ages 3 to 10 are perfect. Bonus points for a spectacular haircut.</span><input id=file type=file accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif"></label><div role=status id=photoStatus>'+(g.photo?thumb(g)+'Looking good! '+act('remove','Pick a different one','link'):'A phone photo of an old print works too. Up to 15 MB.')+'</div>'+tick('permission',escName(g)+' is happy for us to share this photo and these answers with the gang at the party. *',g.consent,true)
 }
 function menuHtml(){
  return '<h3>Our Childhood Menu</h3>'+p('See what everyone is bringing before choosing your own childhood favorite.')+'<aside>Allergens are reported by contributors. These are not guarantees.</aside>'+CATS.map((c,i)=>{let ds=menu.filter(d=>d.cat===c);return '<h3>'+c+'s · '+ds.length+(settings.targets?.[i]?' / suggested '+esc(settings.targets[i]):'')+'</h3>'+(ds.length?ds.map(d=>'<p><b>'+esc(d.name)+'</b> · '+esc(d.by)+'<br>'+esc(d.diet)+' · '+esc(d.all)+'</p>').join(''):p('Still up for grabs!'))}).join('')+act('menu','Refresh menu','soft')
@@ -179,40 +239,40 @@ function warnings(){
  r.dishes.forEach((d,i)=>{let el=$('warn'+i);if(!el)return;let m=matches(r,d,menu);el.innerHTML=m.length?'<b>Someone is already bringing something similar!</b>'+p(m.map(x=>x.name+' · '+x.by).join(', '))+act('change','Choose another dish','soft',i)+act('keep',d.ack===signature(d,m)?'✓ Keeping my dish':'Keep my dish anyway','',i):''})
 }
 function food(){
- return p(foodIntro)+act('menu','View Our Childhood Menu','soft')+p('One dish each, or team up! If you’re cooking together, tick both names on one dish and remove the extra one.')+
- r.guests.map(g=>'<div class=card><b>'+esc(g.name)+'</b>'+esc(r.dishes.filter(d=>d.people.includes(g.id)).map(d=>d.name||'New dish').join(', ')||'No dish yet')+' '+act('add','Add Another Dish','soft',g.id)+'</div>').join('')+
- r.dishes.map((d,i)=>'<section id="dish'+i+'"><div class=bar><h3>'+esc(d.people.map(id=>r.guests.find(g=>g.id===id)?.name).join(' & ')||'Choose a contributor')+'</h3>'+act('delete','Remove dish','link',i)+'</div>'+multi(d,'people','Who’s making it?',r.guests.map(x=>x.id),r.guests.map(x=>x.name))+field(d,'name','What’s cooking?',true)+'<div class=alert id=warn'+i+'></div>'+field(d,'cat','Where does it go on the table?',true,CATS)+field(d,'diet','What kind of dish is it?',true,DIETS)+field(d,'ingredients','What goes in it?',true,'area','Include sauces, toppings and garnishes.')+multi(d,'all','Any allergens in there?',ALL)+(d.all.includes('Other')?field(d,'other','Other allergens',true):'')+field(d,'connection','What’s the story behind this one?',false,'area')+field(d,'qty','How many people can sneak a taste?',true,'number','Small tastes are plenty. No need for a full serving per person.')+multi(d,'serve','What will you need in our kitchen?',SERVE)+(d.serve.some(v=>v!==SERVE[0])?field(d,'prep','Kitchen space, temperature and preparation instructions',false,'area'):'')+field(d,'notes','Anything else we should know?',false,'area')+'<hr></section>').join('')
+ return '<h3>One dish per person, straight from childhood.</h3>'+p(foodIntro)+act('menu','See what’s already coming','soft')+
+ r.guests.map(g=>'<section class=dish><h3>'+esc(g.name)+'</h3>'+r.dishes.map((d,i)=>!d.people.includes(g.id)?'':d.people[0]!==g.id?'<p>Also bringing '+esc(d.name)+' with '+esc(names(r,d))+'</p>':'<div id="dish'+i+'">'+field(d,'name','What did you love eating as a kid?',true)+'<div class=alert id=warn'+i+'></div>'+field(d,'cat','Where does it go on the table?',true,CATS)+field(d,'diet','What kind of dish is it?',true,DIETS)+multi(d,'serve','Need anything in our kitchen?',kitchen,kitchenLabels)+multi(d,'all','Any allergens in it?',ALL)+(d.all.includes('Other')?field(d,'other','Other allergens',true):'')+(r.dishes.filter(x=>x.people.includes(g.id)).length>1?act('delete','Remove extra dish','link',i):'')+'</div>').join('')+'</section>').join('')
 }
 function logistics(){
- return p("Nearly there. Help us count pillows and make room in the fridge.")+field(r,'arrival','When should we expect you? (Eastern time)',true,'time')+field(r,'notes','Anything you want to tell us?',false,'area')+r.guests.map(g=>'<h3>'+esc(g.name)+'</h3>'+field(g,'stay','Saving you a spot in the blanket fort overnight?',true,STAY)+(g.stay===STAY[0]?multi(g,'gear','What should we keep aside for you?',GEAR)+(g.gear.includes('Other')?field(g,'equipment','What else do you need?',true):''):'')+field(g,'diet','Anything you don’t eat?',true,RESTRICT)+field(g,'restrictions','Tell us a little more',g.diet==='Other')+field(g,'allergy','Any food allergies we should know about?',true,AL)+(g.allergy==='Yes'?field(g,'details','What are you allergic to? Let us know if cross-contact is a concern too.',true,'area'):'')).join('')
+ return r.guests.map(g=>'<h3>'+esc(g.name)+'</h3>'+field(g,'stay','Staying over?',true,STAY)+(g.stay===STAY[0]?multi(g,'gear','Need us to save you anything?',GEAR)+(g.gear.includes('Other')?field(g,'equipment','What else do you need?',true):''):'')+field(g,'diet','What do you usually eat?',true,diets)+(g.diet==='Other'?field(g,'restrictions','What works for you?',true):'')+field(g,'allergy','Any food allergies we should know about?',true,AL)+(g.allergy==='Yes'?field(g,'details','What are you allergic to? Let us know if cross-contact is a concern too.',true,'area'):'')).join('')
 }
 function summary(edit){
  let go=x=>edit?act('jump','Edit','link',x):'';
- return '<h3>'+r.guests.length+' attending</h3>'+p(r.guests.map(g=>g.name).join(', ')+(edit?' · '+r.email:''))+go('names')+r.guests.map(g=>'<div class=card><b>'+esc(g.name)+'</b>'+(edit?thumb(g)+'All answered ✓ '+go(g.id)+'<details><summary>Review answers</summary>'+Q.map((k,i)=>g[k]?p(questions[i+1]+' '+g[k]):'').join('')+p([g.artist,g.link].filter(Boolean).join(' '))+'</details>':'')+p(r.dishes.filter(d=>d.people.includes(g.id)).map(d=>d.name).join(', '))+p([g.stay,...(g.stay===STAY[0]?[...g.gear,g.equipment]:[]),...(edit?[g.diet,g.restrictions,g.allergy,g.allergy==='Yes'?g.details:'']:[])].filter(Boolean).join(' · '))+'</div>').join('')+'<h3>Contributions</h3>'+r.dishes.map(d=>p([d.name,names(r,d),d.cat,d.diet,d.qty+' tastes',...(edit?[d.ingredients,publicDish(r,d).all,d.connection,...d.serve,d.prep,d.notes]:[])].filter(Boolean).join(' · '))).join('')+go('food')+act('menu','View Our Childhood Menu','soft')+p('Arrival · '+r.arrival+(edit?' '+(r.notes||''):''))+go('logistics')+(edit?'Pinky promise ✓ '+go('agreement'):'')
+ return '<h3>'+r.guests.length+' attending</h3>'+p(r.guests.map(g=>g.name).join(', ')+(edit?' · '+r.email:''))+go('names')+r.guests.map(g=>'<div class=card><b>'+esc(g.name)+'</b>'+(edit?thumb(g)+'All answered ✓ '+go(g.id)+'<details><summary>Review answers</summary>'+Q.map((k,i)=>g[k]?p(questions[i+1]+' '+g[k]):'').join('')+''+'</details>':'')+p(r.dishes.filter(d=>d.people.includes(g.id)).map(d=>d.name).join(', '))+p([g.stay,...(g.stay===STAY[0]?[...g.gear,g.equipment]:[]),...(edit?[g.diet,g.diet==='Other'?g.restrictions:'',g.allergy,g.allergy==='Yes'?g.details:'']:[])].filter(Boolean).join(' · '))+'</div>').join('')+'<h3>Contributions</h3>'+r.dishes.map(d=>p([d.name,names(r,d),d.cat,d.diet,...(edit?[d.ingredients,publicDish(r,d).all,d.connection,...d.serve,d.prep,d.notes]:[])].filter(Boolean).join(' · '))).join('')+go('food')+act('menu','View Our Childhood Menu','soft')+go('logistics').replace('>Edit<','>Edit sleepover & food needs<')+(edit?'Pinky promise ✓ '+go('agreement'):'')
 }
 function render(keep=false){
  if(step==='home')return home();let y=scrollY;fields={};$('nav').innerHTML=nav();
- let title,body,button='Continue →',g=r.guests.find(x=>x.id===step),route=routes(),i=route.indexOf(step);
+ let title,body,button='Continue →',g=r.guests.find(x=>x.id===step.split('.')[0]),route=routes(),i=route.indexOf(step);
  switch(step){
  case 'attendance':title='RSVP';body='<h3>Adulthood is officially cancelled on December 31st. Are you in?</h3>'+act('yes','YES! Count me in.')+act('no','Can’t make it this time.','soft');button='';break;
  case 'decline':title='We’ll miss you';body=field(r,'name','Your name',true)+field(r,'message','Leave us a little note?',false,'area');button='Let us know';break;
  case 'names':title='The Permission Slip';body='<h3>Who’s staying up with us?</h3>'+'<label>How many of you, counting yourself? *<select id=count>'+Array.from({length:settings.max},(_,j)=>'<option '+(j+1===r.guests.length?'selected':'')+'>'+(j+1)+'</option>').join('')+'</select></label>'+r.guests.map((x,j)=>field(x,'name','Guest '+(j+1)+' — Full name',true)+field(x,'display','What should we call you on the potluck page?',false,'text','Everyone can see this. Leave it blank to use your first name.')+(r.guests.length>1?act('removeGuest','Remove this guest','link',j):'')).join('')+field(r,'email','What’s a good email for you?',true,'email');break;
  case 'food':title='A Taste of Childhood';body=food();break;
  case 'logistics':title='A Tiny Bit of Adulting';body=logistics();break;
- case 'agreement':title="The Little People's Agreement";body='<span class=stamp>Official permission to be a child again.</span><br>'+act('all','Pinky promise to all eight','soft')+pledges.map((x,j)=>tick('p'+j,x,r.promises[j],true)).join('');break;
+ case 'agreement':title="The Little People's Agreement";body='<p class=pledge>I solemnly swear to arrive in my PJs, bring a dish I loved as a kid, leave my adult responsibilities at the door and never utter the words “I’m too old for this.”</p>';button='I pinky promise 🤙';break;
  case 'review':title='Ready to Stay Up Past Your Bedtime?';body=summary(true);button='Grant Me Permission!';break;
  case 'done':title=r.yes?'PERMISSION GRANTED!':"We'll miss you! Here's to a wonderful 2027.";body=(preview?'<div class=alert>Local rehearsal only. Nothing was sent to the hosts.</div>':'')+(r.yes?p('Your adult responsibilities have been temporarily suspended.')+'<h3>December 31, 2026</h3>'+p('See you past your bedtime!')+'<div class=grid>'+facts()+'</div>'+summary(false)+'<h3>What to bring</h3>'+packing()+act('calendar','Add Event to Calendar','soft'):'')+act('again','Edit My RSVP')+act('key','Save my edit link','soft');button='';break;
- default:title='Meet Little You!';body=profile(g)
+ default:title=step.includes('.')?'Little '+escName(g):'Meet Little You!';body=profile(g);button=step.endsWith('.try')?(g===r.guests.at(-1)?'On to the food →':'Next guest →'):'Next →'
  }
- $('app').innerHTML='<div class="wrap wizard">'+(step==='done'?'':'<small>'+(i===0?'Count me in?':'Step '+(i+1)+' of '+route.length)+'</small><progress value="'+(i+1)+'" max="'+route.length+'" aria-label="RSVP progress"></progress>')+'<div class=panel><h2 tabindex="-1">'+esc(title)+'</h2><form id=flow>'+(button&&step!=='review'?'<aside>* Required</aside>':'')+body+'<div role=alert id=error></div><div class=bar>'+(step==='done'?'':act('back','← Back','link'))+(button?'<button>'+button+'</button>':'')+'</div></form></div></div>';
+ $('app').innerHTML='<div class="wrap wizard'+(g?' rewind':'')+'">'+(step==='done'?'':'<small>'+(i===0?'Count me in?':g?'When we were little · '+(r.guests.indexOf(g)+1)+' / '+r.guests.length:({names:'Roll call',food:'The potluck',logistics:'Sleepover',agreement:'Almost there',review:'Last look',decline:'RSVP'}[step]||'RSVP'))+'</small><progress value="'+(i+1)+'" max="'+route.length+'" aria-label="RSVP progress"></progress>')+'<div class=panel><h2 tabindex="-1">'+esc(title)+'</h2><form id=flow>'+(button&&!g&&!['agreement','review'].includes(step)?'<aside>* Required</aside>':'')+body+'<div role=alert id=error></div><div class=bar>'+(step==='done'?'':act('back','← Back','link'))+(button?'<button>'+button+'</button>':'')+'</div></form></div></div>';
+ if(g&&step.includes('.')){let k=step.split('.')[1];document.querySelectorAll('.picks button').forEach(b=>b.setAttribute('aria-pressed',String(g[k]===(b.dataset.a==='skip'?'Nothing comes to mind':b.textContent))));let input=document.querySelector('.memory input');input.placeholder=picks[k]?'Tap below or type your own':'Type your answer'}
  if(step==='food')warnings();if(keep)window.scrollTo(0,y);else{window.scrollTo(0,0);document.querySelector('h2').focus({preventScroll:true})}draft()
 }
-async function move(to){if(to==='food'||to==='review'){if(to==='food'&&!r.initialized){r.dishes=r.guests.map(g=>dish(g.id));r.initialized=true}step=to;render();await refresh()}else{step=to;render()}}
+async function move(to){if(to==='food'||to==='review'){if(to==='food'){for(let g of r.guests)if(!r.dishes.some(d=>d.people.includes(g.id)))r.dishes.push(dish(g.id));r.initialized=true}step=to;render();await refresh()}else{step=to;render()}}
 function changed(){request=uid();draft()}
 document.oninput=e=>{
  let t=e.target,a=t.dataset.f;if(!a||a.startsWith('pack.'))return;
  if(fields[a]){let [o,k]=fields[a];if(t.closest('.memory'))t.closest('.memory').querySelectorAll('.picks button').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.a==='skip'?'Nothing comes to mind':b.textContent)===t.value)));if(t.type==='checkbox'){
- let v=t.value;let exclusive={gear:GEAR[0],all:'None known',serve:SERVE[0]}[k];o[k]=t.checked?(v===exclusive?[v]:[...o[k].filter(x=>x!==exclusive),v]):o[k].filter(x=>x!==v);render(true)
+ let v=t.value;let exclusive={gear:GEAR[0],all:'None known',serve:'Nothing'}[k];o[k]=t.checked?(v===exclusive?[v]:[...o[k].filter(x=>x!==exclusive),v]):o[k].filter(x=>x!==v);render(true)
  }else{o[k]=t.value;if(['stay','allergy'].includes(k)||k==='diet'&&step==='logistics')render(true);if(step==='food'&&k==='name'){delete o.ack;warnings()}}
  }else if(a==='permission')r.guests.find(x=>x.id===step).consent=t.checked;
  else if(/^p\d$/.test(a))r.promises[+a[1]]=t.checked;
@@ -241,8 +301,10 @@ async function restore(k,draftOnly){
  check(/^[a-f0-9]{64}$/.test(k),'Paste the private edit link you saved.');
  working('Opening your RSVP…');let v;
  if(draftOnly){try{v=await seal(k,JSON.parse(localStorage.getItem('pob.draft')),true)}catch{throw Error('This draft belongs to another session.')}}
- else{let result=await rpc('read',{key:k});v={r:result.r,rev:result.rev,request:uid(),step:'attendance'};v.r.initialized=v.r.yes;v.r.promises??=Array(8).fill(false)}
+ else{let result=await rpc('read',{key:k});v={r:result.r,rev:result.rev,request:uid(),step:'attendance'};v.r.initialized=v.r.yes;v.r.pledge=false}
  let images={};for(let g of v.r.guests)if(g.photo){try{images[g.photo]='data:image/jpeg;base64,'+await rpc('photo',{key:k,id:g.id,photo:g.photo})}catch{if(!draftOnly||!e.message.includes('expired'))throw Error('Could not load a saved photo. Retry.');delete g.photo;g.consent=false;v.step=g.id}}
+ for(const g of v.r.guests){if(g.diet==='None')g.diet='Everything';if(g.diet==='Avoids eggs'){g.diet='Other';g.restrictions=g.restrictions||'Avoids eggs'}}
+ for(const d of v.r.dishes)d.serve=d.serve.map(x=>({'Ready to serve':'Nothing','Needs refrigeration':'Fridge'}[x]||x)).filter(x=>kitchen.includes(x));
  key=k;pics=images;r=v.r;rev=v.rev;request=v.request;working();await move(v.step)
 }
 async function submit(){
@@ -259,7 +321,9 @@ document.onsubmit=async e=>{e.preventDefault();if(busy)return;try{
  if(step==='review'||step==='decline')return await submit();
  if(step==='attendance')return;
  if(step==='food'){working('Checking the latest menu…');await refresh();working()}
- if(step==='agreement')r.group=r.consent=r.guests.every(x=>x.consent===true);validate(r,settings.max,menu,step);let a=routes();await move(a[a.indexOf(step)+1])
+ if(step==='agreement'){r.group=r.consent=r.guests.every(x=>x.consent===true);r.pledge=true}
+ let [who,q]=step.split('.'),kid=r.guests.find(g=>g.id===who);
+ if(kid){check(kid.photo&&kid.consent,'Pick a childhood photo and tick the box first.');if(q)check(kid[q]?.trim(),'Type an answer, tap a choice or pass.')}else validate(r,settings.max,menu,step);let a=routes();await move(a[a.indexOf(step)+1])
  }catch(e){error(e)}};
 function calendar(){
  let ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Past Our Bedtime//EN','BEGIN:VEVENT','UID:pastourbedtime2027@invitation','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART;TZID=America/Detroit:20261231T180000',...(settings.end?['DTEND;TZID=America/Detroit:'+settings.end]:[]),'SUMMARY:Past Our Bedtime','LOCATION:'+settings.location.replaceAll(',','\\,'),'END:VEVENT','END:VCALENDAR',''].join('\r\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='Past-Our-Bedtime.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
@@ -268,7 +332,7 @@ document.onclick=async e=>{
  let t=e.target.closest('[data-a]');if(!t||busy)return;let {a,i}=t.dataset,g=r?.guests.find(x=>x.id===step);
  try{
  switch(a){
- case 'start':if(sessionStorage.getItem('pob.key')&&localStorage.getItem('pob.draft')&&!confirm('Replace the saved draft on this device? Choose Cancel and Resume draft to keep it.'))return;resetDraft();key=token();request=uid();rev=0;pics={};r={guests:[guest()],dishes:[],promises:Array(8).fill(false)};return await move('attendance');
+ case 'start':if(sessionStorage.getItem('pob.key')&&localStorage.getItem('pob.draft')&&!confirm('Replace the saved draft on this device? Choose Cancel and Resume draft to keep it.'))return;resetDraft();key=token();request=uid();rev=0;pics={};r={guests:[guest()],dishes:[],pledge:false};return await move('attendance');
  case 'key':return codeBox();
  case 'copy':$('secret').select();await navigator.clipboard.writeText(personalLink());t.textContent='Copied';return;
  case 'close':return $('modal').close();
@@ -289,7 +353,7 @@ document.onclick=async e=>{
  input.value=value;input.dispatchEvent(new Event('input',{bubbles:true}));
  t.closest('.picks').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===t)));return}
  case 'remove':delete g.photo;g.consent=false;break;
- case 'all':r.promises.fill(true);break;
+ 
  case 'add':r.dishes.push(dish(i));changed();render(true);return $('dish'+(r.dishes.length-1)).scrollIntoView();
  case 'delete':if(!r.dishes[i].name||confirm('Remove this dish?'))r.dishes.splice(+i,1);break;
  case 'change':r.dishes[i].name='';delete r.dishes[i].ack;break;
